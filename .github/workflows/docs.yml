@@ -24,6 +24,7 @@ jobs:
       - run: uv sync --locked --python 3.12
       - run: uv run --locked --offline python tools/verify.py
       - run: uv run --locked --offline python historical/2017/verify.py
+      - run: uv run --locked --offline python historical/2017/bundle.py
       - run: uv run --locked --offline python historical/2017/test_recovery.py
       - run: uv run --locked --offline python tools/test_record.py
       - run: uv run --locked --offline python tools/demo.py

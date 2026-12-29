@@ -10,7 +10,7 @@ Tito conceived Alexandria, made the card, developed the census and receipt metho
 
 We expect Alexandria to become an ongoing workstream of the [6529 Network Museum](https://6529.io/museum/network), with Tito leading the artistic and archival work. [Card #593](editions/001.md) starts with Internet Archive video. Tito envisions a [series of Meme Cards](https://6529.io/waves/b38288e6-ca9d-45ce-8323-3dc5e094f04e?serialNo=1783744), each bringing another collection into the record.
 
-Read the [work plan](PLAN.md) for the census, tools for archives and the proposed link from a collected artwork to its evidence. The [2017 recovery](historical/2017/README.md) follows one of Tito’s examples back to an earlier Bitcoin record.
+The [2017 recovery](historical/2017/README.md) traces 6,426 distinct SHA-1 values in Tito’s film lists to a Bitcoin record from 10 May 2017. You can check the proofs without contacting the original timestamp service.
 
 ## Try Tito’s example
 
@@ -39,6 +39,7 @@ A row represents a distinct file fingerprint within a list. One film can have ma
 
 | Task | Start here |
 | --- | --- |
+| Explore the proposed census and how collectors can find the evidence | [Work plan](PLAN.md) |
 | Run the census and reproduce the film list format | [Tito’s census and the list builder](tools/census/README.md) |
 | Implement a second reader | [Technical specification, draft v1](SPECIFICATION.md) |
 | Follow the first card’s commitments and spending | [Edition 001](editions/001.md) |
