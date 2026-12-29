@@ -1,0 +1,4 @@
+url,bytes,md5,piece_bytes,sha1_count,piece_list_sha256
+https://planet.openstreetmap.org/pbf/planet-261207.osm.pbf,96336880702,c82c3e978a93de5f4ad28bd3de2b0d85,4194304,22969,89bf1b9de33935dbcb13c56877a6a8d289a15723cd85ab49225f26176a922a67
+https://planet.openstreetmap.org/pbf/planet-261214.osm.pbf,96463946993,fe77a9f4bf0295f80f2bc3dd99e5ced4,4194304,22999,fbcb73a63844a07ff76c2afc8261bce09c3395bfdd1cc060b70461573c684291
+https://planet.openstreetmap.org/pbf/planet-261221.osm.pbf,96568245666,ddf1f4592c7a898800964e4066763dfa,4194304,23024,b5065af6e97067f4d4c286769bafab0313ed8160f87b3ab3e99807d781e483ea

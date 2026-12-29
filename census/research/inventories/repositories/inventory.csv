@@ -1,0 +1,14 @@
+id,scope,items,unit,bytes,digest_count,algorithm,url,notes
+67,OpenAIRE Research Graph 10.6.0,38,files,330763673600,38,MD5,https://zenodo.org/api/records/17725827,"One Zenodo community release, overlapping later releases."
+71,OpenAIRE Graph 11.1.1,67,files,378405108072,67,MD5,https://zenodo.org/api/records/20428976,Related data release only. Coverage of the Explore portal remains open.
+115,Joconde RDF conversion,29,files,65435422,29,MD5,https://zenodo.org/api/records/3986498,Third-party transformation of the national database. Louvre attribution remains open.
+219,Bionomia linked collectors for Australian Museum OZCAM records,9,files,7524585,9,MD5,https://zenodo.org/api/records/18689778,Volunteer enrichment only. Collection Explorer coverage remains open.
+354,Delpher newspaper collection datasheet,1,files,358377,1,MD5,https://zenodo.org/api/records/18607862,Documentation PDF only. Excludes newspapers.
+363,Australian Parliamentary Hansard 2026.11 XML inputs,15585,files,10624147184,15585,SHA-256,https://zenodo.org/api/records/24077637/files/manifest.csv/content,Australian Parliamentary Speech project manifest. Uncompressed XML only. Trove attribution remains open.
+563,RecordSearch series statistics 2016 through 2025,4,files,53253038,4,MD5,https://zenodo.org/api/records/20281169,Derived statistics only. Excludes archive objects.
+1318,FIU Dataverse Nouvelliste 1.0,105,files,164712559741,105,MD5,https://dataverse.fiu.edu/api/datasets/2572/versions/1.0,Haitian newspaper deposit in dLOC as Data. Same title as ID 1315. Excludes other holdings.
+1497,Indian Ocean Commission climate vulnerability reports,4,files,39215885,4,MD5,https://zenodo.org/api/records/10039785,Regional release includes Comoros and other islands.
+1728,Ancient Burmese Inscriptions scans and transcripts,19,files,835474604,19,MD5,https://zenodo.org/api/records/1202320,Related six-volume edition. Departmental collection identity remains open.
+1895,REPUBLIC States General resolutions segmentation v8,4,files,1145900029,4,MD5,https://zenodo.org/api/records/25214848,Derived transcription dataset. Exact source series remains open. SHA256SUMS listed.
+2602,Tonga broadcast speech segments,1,files,30401300968,1,MD5,https://zenodo.org/api/records/7543819,One audio package only.
+2764,Official Moroccan Curricular Corpus,2,files,63611922,2,MD5,https://zenodo.org/api/records/25336671,Research compilation only. Ministry custody remains open.
