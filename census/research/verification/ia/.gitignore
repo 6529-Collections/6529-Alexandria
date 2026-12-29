@@ -1,0 +1,5 @@
+snap/
+sample-counts/
+ia.csv
+observed-*.json
+observed-*.csv
