@@ -1,0 +1,18 @@
+{
+  "zen": "https://zenodo.org/api/records/23496168",
+  "zencom": "https://zenodo.org/api/communities?size=1",
+  "fig": "https://api.figshare.com/v2/articles/35515264",
+  "harvard": "https://dataverse.harvard.edu/api/info/metrics/datasets",
+  "hathi": "https://www.hathitrust.org/files/hathifiles/hathi_file_list.json",
+  "nara": "https://nara-national-archives-catalog.s3.amazonaws.com/?list-type=2&prefix=zip/",
+  "joc": "https://www.data.gouv.fr/api/1/datasets/5b448216a3a729752eb11d6f/",
+  "cc": "https://data.commoncrawl.org/crawl-data/CC-NEWS/2026/11/warc.paths.gz",
+  "econ1": "https://www2.census.gov/programs-surveys/economic-census/data/2022/sector00/EC2200BASIC.zip",
+  "county": "https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23co.zip",
+  "susb1": "https://www2.census.gov/programs-surveys/susb/datasets/2023/msa_3digitnaics_2023.txt",
+  "nes1": "https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2023/historical-datasets/nonemp23co.zip",
+  "fr": "https://www.govinfo.gov/bulkdata/FR/2025/FR-2025.zip",
+  "bls": "https://data.bls.gov/cew/data/files/2025/csv/2025_annual_singlefile.zip",
+  "bds": "https://www2.census.gov/programs-surveys/bds/data/BDSTIMESERIES.zip",
+  "vbb": "https://www.vbb.de/vbbgtfs"
+}

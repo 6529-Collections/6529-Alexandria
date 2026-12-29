@@ -4,6 +4,8 @@ Tito Jankowski’s Alexandria begins with a question about one file. The census 
 
 A Jordanian school textbook, a regional newspaper and the conservation history of a painting can each preserve something a global catalogue misses. Research begins both with a place and with a subject. We expect the two routes to find some of the same material. Where they disagree, investigate what each route missed.
 
+The [size and checksum survey](research/scale/README.md) revisits 2,733 leads. It includes file lists, measured releases and transfer estimates.
+
 The [verification register](research/verification/README.md) follows all 2,838 leads and proposes [ten tests](research/verification/priorities.md) in order of priority.
 
 Read the [first survey](research/first-round.md) for measured results, source pilots, a capacity model and an offline tool for custodians.
