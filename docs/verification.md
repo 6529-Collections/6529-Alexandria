@@ -14,6 +14,18 @@ uv run --locked --offline python tools/demo.py
 
 The default run checks three complete film lists. It checks timestamp evidence for eight more digests. It reads the Bitcoin headers saved with the [record](../evidence/index.json). The demonstration reproduces list bytes from published pairs. It performs a fresh census only on three synthetic files.
 
+## Check the 2017 Internet Archive record
+
+The [recovery test](../historical/2017/README.md) compares 11,076 distinct SHA-1 values from Tito’s three film lists with the initial OpenTimestamps commitment. Run these checks after the setup above.
+
+```sh
+uv run --locked --offline python historical/2017/verify.py
+uv run --locked --offline python historical/2017/bundle.py
+uv run --locked --offline python historical/2017/test_recovery.py
+```
+
+The first command checks three thumbnail proofs. The second checks all 6,426 matches against the saved header for Bitcoin block 465751. The third runs the regression tests. The 2017 commitment covers the older SHA-1 values. The SHA-256 fingerprints in Tito’s lists have their own dates.
+
 ## Compare independent sources
 
 ```sh

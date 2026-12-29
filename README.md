@@ -22,6 +22,14 @@ The command retrieves [one thumbnail](https://archive.org/download/LostLandscape
 
 To check the records without requesting the image, omit `--example`. The first run installs the locked dependencies. [Repeat the checks](docs/verification.md) to verify the public copies, compare Bitcoin headers or look up a file on your own computer.
 
+## Check the same frame in 2017
+
+The [Internet Archive recovery](historical/2017/README.md) traces the Detroit thumbnail and 6,425 other distinct SHA-1 values from Tito’s three film lists to a Bitcoin commitment dated 10 May 2017. You can check all 6,426 proofs offline after installing the dependencies.
+
+```sh
+uv run --locked --offline python historical/2017/bundle.py
+```
+
 ## Published lists
 
 | Tito’s collection | Rows | Earliest Bitcoin block in the receipt | UTC date |
