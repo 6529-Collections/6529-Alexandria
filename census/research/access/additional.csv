@@ -1,0 +1,5 @@
+id,bytes,scope,url,notes
+1333,9110000,Indonesian long form population census booklet,https://www.bps.go.id/id/publication/2023/01/27/ffb5939b4393e5b1146a9b91/the-result-of-long-form-population-census-2020.html,Publisher reports 9.11 MB. Rounded decimal conversion.
+2193,2424000,Zgodovinski časopis volume 79 issue 3/4 PDF,https://www.dlib.si/details/URN:NBN:SI:doc-B1UMQPBW,Publisher reports 2424 kB. Decimal conversion.
+2201,134196756,JanMayen_Österreich_1883.png original scan,https://data.npolar.no/map/archive/12adfb45-be75-5b6b-a9d5-062deff78379,Publisher reports 127.98 MiB. Rounded to the nearest byte after binary conversion.
+1516,4965343104,DPRKTexts original PDF files,https://archive.org/metadata/DPRKTexts/files,371 distinct original PDF names with MD5 and SHA-1 fields. Excludes other formats and derivatives.

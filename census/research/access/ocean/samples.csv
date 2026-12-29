@@ -1,0 +1,6 @@
+page,rows,bytes,total_results,url
+1,100,480845,37091314,https://api.digitalnz.org/v3/records.json?per_page=100&page=1
+25,100,346910,37091314,https://api.digitalnz.org/v3/records.json?per_page=100&page=25
+50,100,430693,37091314,https://api.digitalnz.org/v3/records.json?per_page=100&page=50
+75,100,426464,37091314,https://api.digitalnz.org/v3/records.json?per_page=100&page=75
+100,100,436728,37091314,https://api.digitalnz.org/v3/records.json?per_page=100&page=100

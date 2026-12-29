@@ -25,7 +25,11 @@ jobs:
       - run: uv sync --locked --python 3.12
       - run: uv run --locked --offline python census/research/verification/check.py
       - run: uv run --locked --offline python census/research/scale/check.py
-      - run: uv run --locked --offline python census/research/inventories/report.py
+      - name: Reconcile census exports
+        run: |
+          python census/research/scale/export.py "$RUNNER_TEMP/scale.csv"
+          python census/research/inventories/report.py "$RUNNER_TEMP/scale.csv" "$RUNNER_TEMP/inventories.csv"
+          python census/research/access/report.py "$RUNNER_TEMP/inventories.csv" "$RUNNER_TEMP/access.csv"
       - run: python check.py
         working-directory: census/research/scale/gov
       - run: uv run --locked --offline python tools/verify.py
