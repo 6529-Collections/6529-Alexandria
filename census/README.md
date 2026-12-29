@@ -4,6 +4,8 @@ Tito Jankowski’s Alexandria begins with a question about one file. The census 
 
 A Jordanian school textbook, a regional newspaper and the conservation history of a painting can each preserve something a global catalogue misses. Research begins both with a place and with a subject. We expect the two routes to find some of the same material. Where they disagree, investigate what each route missed.
 
+Read the [first survey](research/first-round.md) for measured results, source pilots, a capacity model and an offline tool for custodians.
+
 ## Working structure
 
 As records arrive, put research content under `content/`. A single record owns each fact. Country pages, subject pages and reports can point to it or derive their totals from it.

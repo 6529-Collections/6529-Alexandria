@@ -1,0 +1,346 @@
+assignment	topic	responses	candidate_pairs_before_deduplication
+baseline-0	Internet Archive items	1	9
+baseline-1	Wayback Machine	1	9
+baseline-10	Gallica	1	9
+baseline-11	Digital Public Library of America	1	9
+baseline-12	WorldCat	1	9
+baseline-13	OpenAlex	1	9
+baseline-14	Crossref	1	9
+baseline-15	DataCite	2	11
+baseline-16	Zenodo	1	9
+baseline-17	Software Heritage	1	9
+baseline-18	OpenAIRE	1	9
+baseline-19	AWS Open Data registry	1	9
+baseline-2	Archive-It	1	9
+baseline-20	Library of Congress	1	9
+baseline-21	Louvre Collections	1	9
+baseline-22	Bundesarchiv	1	9
+baseline-23	Jordan Ministry of Education public curriculum	1	9
+baseline-3	Common Crawl	1	9
+baseline-4	Wikimedia Commons	1	9
+baseline-5	Wikidata	1	9
+baseline-6	Wikipedia dumps	1	9
+baseline-7	Project Gutenberg	1	9
+baseline-8	HathiTrust	1	9
+baseline-9	Europeana	1	9
+design-0	100 PB ingress versus bringing compute to the data	1	0
+design-1	100 PB frozen SHA256 manifests vs full rereads	1	0
+design-10	publisher open source reproducible builds and benchmarks	1	0
+design-11	custodian CLI offline manifest export protocol and UX	1	0
+design-12	nontechnical archive staff local hashing desktop app	1	0
+design-13	resumable transfers and object version pinning	1	0
+design-14	request budgeting and rate limiting when archive consents	1	0
+design-15	mix of small files local HDD SSD network bottlenecks	1	0
+design-16	cloud partner run-in-place manifest verification	1	0
+design-17	dataset incremental updates corrections and removals	1	0
+design-18	content addressed storage and independent mirroring cost	1	0
+design-19	SHA256 manifest tree proofs interoperable specification	1	0
+design-2	Amazon S3 checksum inventory and batch pricing units	1	0
+design-20	deduplication across archives without losing provenance	1	0
+design-21	Internet Archive overlap sampling design and estimation	1	0
+design-22	Internet Archive per-file census at low cost	1	0
+design-23	previous public timestamp verification and signed manifests	1	0
+design-24	metadata long term archival recovery from Ethereum	1	0
+design-25	Ethereum Bitcoin two-way anchoring archival verification	1	0
+design-26	successive NFT discovery linking previous release	1	0
+design-27	scale cost of annual release and preserving receipts	1	0
+design-28	verification library offline CLI low memory	1	0
+design-29	accessibility multilingual local community review	1	0
+design-3	regional transfer egress retrieval and request fees	1	0
+design-30	rights consent and avoiding publication of sensitive metadata	1	0
+design-31	census data schema validation and change control	1	0
+design-32	funding institutional incentives and success metrics	1	0
+design-33	collection prioritization by marginal value and fragility	1	0
+design-34	cold storage recovery test annual budget	1	0
+design-35	provider neutral capacity model uncertainty and scenarios	1	0
+design-36	measuring energy and embodied costs of large archival reads	1	0
+design-37	throughput pipeline scheduler queue and checkpoint design	1	0
+design-38	100PB annual growth and realistic sustained network links	1	0
+design-39	building a representative benchmark corpus without copying works	1	0
+design-4	GCS and Azure colocation and checksum reuse	1	0
+design-5	economics 100 million small objects versus 1 PB large objects	1	0
+design-6	CPU SHA256 multithread benchmark design streaming	1	0
+design-7	GPU SHA256 throughput versus PCIe and CPU break-even	1	0
+design-8	CUDA multi-file SHA256 implementation specifications	1	0
+design-9	CPU hasher Rust portable SIMD implementation plan	1	0
+field-0	national libraries and digitized newspapers	1	9
+field-1	cinema television radio and audio	1	9
+field-10	biodiversity specimen catalogs	1	9
+field-11	cartography maps and land surveys	1	9
+field-12	archaeology and heritage scans	2	11
+field-13	world language dictionaries and manuscripts	1	9
+field-14	community and oral histories consent first	1	8
+field-15	web archives and historical forums	1	9
+field-16	software heritage and reproducible releases	1	9
+field-17	digital art and public blockchains	1	9
+field-18	open scholarly publications and preprints	1	9
+field-19	trade shipping and industry	1	9
+field-2	art museums paintings photography	1	9
+field-20	world religions and translations	1	9
+field-21	public international organizations	1	9
+field-22	humanities archives diaspora history	1	9
+field-23	multilateral development data	1	9
+field-24	musical heritage catalog metadata only	2	17
+field-25	digital preservation and previous timestamps	1	9
+field-26	petabyte open datasets in AWS	1	9
+field-27	petabyte open datasets on other clouds	1	9
+field-28	historic legislative debates	1	9
+field-29	urban planning and architecture	1	9
+field-3	official gazettes and court opinions	1	9
+field-30	open transport timetables and maps	1	9
+field-31	public domain literature	1	9
+field-4	education textbooks historical curricula	1	9
+field-5	economic census data and statistical yearbooks	1	9
+field-6	meteorology and climate reanalysis	1	9
+field-7	earth observation space imagery	1	9
+field-8	geological and ocean observations	1	9
+field-9	astronomy and physics open data	1	9
+geo-AD	Andorra (AD)	1	9
+geo-AE	United Arab Emirates (AE)	1	9
+geo-AF	Afghanistan (AF)	1	9
+geo-AG	Antigua and Barbuda (AG)	1	9
+geo-AI	Anguilla (AI)	1	9
+geo-AL	Albania (AL)	1	9
+geo-AM	Armenia (AM)	1	9
+geo-AO	Angola (AO)	1	9
+geo-AQ	Antarctica (AQ)	1	9
+geo-AR	Argentina (AR)	1	9
+geo-AS	American Samoa (AS)	1	9
+geo-AT	Austria (AT)	1	9
+geo-AU	Australia (AU)	2	18
+geo-AW	Aruba (AW)	1	9
+geo-AX	Åland Islands (AX)	1	9
+geo-AZ	Azerbaijan (AZ)	1	9
+geo-BA	Bosnia and Herzegovina (BA)	1	9
+geo-BB	Barbados (BB)	1	9
+geo-BD	Bangladesh (BD)	1	9
+geo-BE	Belgium (BE)	1	9
+geo-BF	Burkina Faso (BF)	1	9
+geo-BG	Bulgaria (BG)	1	9
+geo-BH	Bahrain (BH)	1	9
+geo-BI	Burundi (BI)	1	9
+geo-BJ	Benin (BJ)	1	9
+geo-BL	Saint Barthélemy (BL)	1	9
+geo-BM	Bermuda (BM)	1	9
+geo-BN	Brunei Darussalam (BN)	1	9
+geo-BO	Bolivia, Plurinational State of (BO)	1	9
+geo-BQ	Bonaire, Sint Eustatius and Saba (BQ)	1	9
+geo-BR	Brazil (BR)	2	17
+geo-BS	Bahamas (BS)	1	9
+geo-BT	Bhutan (BT)	1	9
+geo-BV	Bouvet Island (BV)	1	9
+geo-BW	Botswana (BW)	1	9
+geo-BY	Belarus (BY)	1	9
+geo-BZ	Belize (BZ)	1	9
+geo-CA	Canada (CA)	2	18
+geo-CC	Cocos (Keeling) Islands (CC)	1	9
+geo-CD	Congo, The Democratic Republic of the (CD)	1	9
+geo-CF	Central African Republic (CF)	1	9
+geo-CG	Congo (CG)	1	9
+geo-CH	Switzerland (CH)	1	9
+geo-CI	Côte d'Ivoire (CI)	1	9
+geo-CK	Cook Islands (CK)	1	9
+geo-CL	Chile (CL)	1	9
+geo-CM	Cameroon (CM)	1	9
+geo-CN	China (CN)	2	18
+geo-CO	Colombia (CO)	1	9
+geo-CR	Costa Rica (CR)	1	9
+geo-CU	Cuba (CU)	1	9
+geo-CV	Cabo Verde (CV)	2	10
+geo-CW	Curaçao (CW)	1	9
+geo-CX	Christmas Island (CX)	1	9
+geo-CY	Cyprus (CY)	1	9
+geo-CZ	Czechia (CZ)	1	9
+geo-DE	Germany (DE)	2	18
+geo-DJ	Djibouti (DJ)	1	9
+geo-DK	Denmark (DK)	1	9
+geo-DM	Dominica (DM)	1	6
+geo-DO	Dominican Republic (DO)	1	9
+geo-DZ	Algeria (DZ)	1	9
+geo-EC	Ecuador (EC)	1	9
+geo-EE	Estonia (EE)	1	9
+geo-EG	Egypt (EG)	2	17
+geo-EH	Western Sahara (EH)	1	9
+geo-ER	Eritrea (ER)	1	7
+geo-ES	Spain (ES)	1	9
+geo-ET	Ethiopia (ET)	1	9
+geo-FI	Finland (FI)	1	9
+geo-FJ	Fiji (FJ)	1	9
+geo-FK	Falkland Islands (Malvinas) (FK)	1	9
+geo-FM	Micronesia, Federated States of (FM)	1	9
+geo-FO	Faroe Islands (FO)	1	9
+geo-FR	France (FR)	2	18
+geo-GA	Gabon (GA)	1	9
+geo-GB	United Kingdom (GB)	2	18
+geo-GD	Grenada (GD)	2	14
+geo-GE	Georgia (GE)	1	9
+geo-GF	French Guiana (GF)	1	9
+geo-GG	Guernsey (GG)	1	9
+geo-GH	Ghana (GH)	1	9
+geo-GI	Gibraltar (GI)	1	9
+geo-GL	Greenland (GL)	1	9
+geo-GM	Gambia (GM)	1	9
+geo-GN	Guinea (GN)	1	9
+geo-GP	Guadeloupe (GP)	1	9
+geo-GQ	Equatorial Guinea (GQ)	1	9
+geo-GR	Greece (GR)	1	9
+geo-GS	South Georgia and the South Sandwich Islands (GS)	1	9
+geo-GT	Guatemala (GT)	1	9
+geo-GU	Guam (GU)	1	9
+geo-GW	Guinea-Bissau (GW)	1	9
+geo-GY	Guyana (GY)	1	9
+geo-HK	Hong Kong (HK)	1	9
+geo-HM	Heard Island and McDonald Islands (HM)	1	9
+geo-HN	Honduras (HN)	1	9
+geo-HR	Croatia (HR)	1	9
+geo-HT	Haiti (HT)	1	9
+geo-HU	Hungary (HU)	1	9
+geo-ID	Indonesia (ID)	2	16
+geo-IE	Ireland (IE)	1	9
+geo-IL	Israel (IL)	1	9
+geo-IM	Isle of Man (IM)	1	9
+geo-IN	India (IN)	2	18
+geo-IO	British Indian Ocean Territory (IO)	1	9
+geo-IQ	Iraq (IQ)	1	9
+geo-IR	Iran, Islamic Republic of (IR)	1	9
+geo-IS	Iceland (IS)	1	9
+geo-IT	Italy (IT)	1	9
+geo-JE	Jersey (JE)	1	9
+geo-JM	Jamaica (JM)	1	9
+geo-JO	Jordan (JO)	2	18
+geo-JP	Japan (JP)	2	18
+geo-KE	Kenya (KE)	1	9
+geo-KG	Kyrgyzstan (KG)	1	9
+geo-KH	Cambodia (KH)	1	9
+geo-KI	Kiribati (KI)	1	9
+geo-KM	Comoros (KM)	1	9
+geo-KN	Saint Kitts and Nevis (KN)	1	9
+geo-KP	Korea, Democratic People's Republic of (KP)	1	9
+geo-KR	Korea, Republic of (KR)	2	17
+geo-KW	Kuwait (KW)	1	9
+geo-KY	Cayman Islands (KY)	1	9
+geo-KZ	Kazakhstan (KZ)	1	9
+geo-LA	Lao People's Democratic Republic (LA)	1	9
+geo-LB	Lebanon (LB)	1	9
+geo-LC	Saint Lucia (LC)	1	9
+geo-LI	Liechtenstein (LI)	1	9
+geo-LK	Sri Lanka (LK)	1	9
+geo-LR	Liberia (LR)	1	9
+geo-LS	Lesotho (LS)	1	9
+geo-LT	Lithuania (LT)	1	9
+geo-LU	Luxembourg (LU)	1	9
+geo-LV	Latvia (LV)	1	9
+geo-LY	Libya (LY)	1	9
+geo-MA	Morocco (MA)	2	11
+geo-MC	Monaco (MC)	1	9
+geo-MD	Moldova, Republic of (MD)	1	9
+geo-ME	Montenegro (ME)	1	9
+geo-MF	Saint Martin (French part) (MF)	1	9
+geo-MG	Madagascar (MG)	1	9
+geo-MH	Marshall Islands (MH)	1	9
+geo-MK	North Macedonia (MK)	1	9
+geo-ML	Mali (ML)	1	9
+geo-MM	Myanmar (MM)	1	8
+geo-MN	Mongolia (MN)	1	9
+geo-MO	Macao (MO)	1	8
+geo-MP	Northern Mariana Islands (MP)	2	10
+geo-MQ	Martinique (MQ)	1	8
+geo-MR	Mauritania (MR)	1	9
+geo-MS	Montserrat (MS)	1	9
+geo-MT	Malta (MT)	1	9
+geo-MU	Mauritius (MU)	1	9
+geo-MV	Maldives (MV)	1	9
+geo-MW	Malawi (MW)	1	9
+geo-MX	Mexico (MX)	2	18
+geo-MY	Malaysia (MY)	1	9
+geo-MZ	Mozambique (MZ)	1	9
+geo-NA	Namibia (NA)	1	9
+geo-NC	New Caledonia (NC)	1	9
+geo-NE	Niger (NE)	1	9
+geo-NF	Norfolk Island (NF)	1	9
+geo-NG	Nigeria (NG)	2	18
+geo-NI	Nicaragua (NI)	1	9
+geo-NL	Netherlands (NL)	1	9
+geo-NO	Norway (NO)	1	9
+geo-NP	Nepal (NP)	1	9
+geo-NR	Nauru (NR)	1	9
+geo-NU	Niue (NU)	1	9
+geo-NZ	New Zealand (NZ)	1	9
+geo-OM	Oman (OM)	1	9
+geo-PA	Panama (PA)	2	10
+geo-PE	Peru (PE)	1	9
+geo-PF	French Polynesia (PF)	1	8
+geo-PG	Papua New Guinea (PG)	1	9
+geo-PH	Philippines (PH)	1	9
+geo-PK	Pakistan (PK)	1	9
+geo-PL	Poland (PL)	1	9
+geo-PM	Saint Pierre and Miquelon (PM)	1	8
+geo-PN	Pitcairn (PN)	1	9
+geo-PR	Puerto Rico (PR)	1	9
+geo-PS	Palestine, State of (PS)	1	9
+geo-PT	Portugal (PT)	1	9
+geo-PW	Palau (PW)	1	8
+geo-PY	Paraguay (PY)	1	9
+geo-QA	Qatar (QA)	1	9
+geo-RE	Réunion (RE)	1	9
+geo-RO	Romania (RO)	1	9
+geo-RS	Serbia (RS)	1	9
+geo-RU	Russian Federation (RU)	1	9
+geo-RW	Rwanda (RW)	1	9
+geo-SA	Saudi Arabia (SA)	1	9
+geo-SB	Solomon Islands (SB)	1	9
+geo-SC	Seychelles (SC)	1	9
+geo-SD	Sudan (SD)	1	9
+geo-SE	Sweden (SE)	1	9
+geo-SG	Singapore (SG)	1	9
+geo-SH	Saint Helena, Ascension and Tristan da Cunha (SH)	1	9
+geo-SI	Slovenia (SI)	1	9
+geo-SJ	Svalbard and Jan Mayen (SJ)	1	9
+geo-SK	Slovakia (SK)	1	9
+geo-SL	Sierra Leone (SL)	1	9
+geo-SM	San Marino (SM)	1	9
+geo-SN	Senegal (SN)	1	9
+geo-SO	Somalia (SO)	1	9
+geo-SR	Suriname (SR)	1	9
+geo-SS	South Sudan (SS)	1	9
+geo-ST	Sao Tome and Principe (ST)	1	9
+geo-SV	El Salvador (SV)	1	9
+geo-SX	Sint Maarten (Dutch part) (SX)	1	9
+geo-SY	Syrian Arab Republic (SY)	1	9
+geo-SZ	Eswatini (SZ)	1	9
+geo-TC	Turks and Caicos Islands (TC)	1	9
+geo-TD	Chad (TD)	1	9
+geo-TF	French Southern Territories (TF)	1	9
+geo-TG	Togo (TG)	1	9
+geo-TH	Thailand (TH)	1	9
+geo-TJ	Tajikistan (TJ)	1	3
+geo-TK	Tokelau (TK)	1	9
+geo-TL	Timor-Leste (TL)	1	9
+geo-TM	Turkmenistan (TM)	2	13
+geo-TN	Tunisia (TN)	1	9
+geo-TO	Tonga (TO)	1	9
+geo-TR	Türkiye (TR)	1	9
+geo-TT	Trinidad and Tobago (TT)	1	9
+geo-TV	Tuvalu (TV)	1	9
+geo-TW	Taiwan, Province of China (TW)	1	9
+geo-TZ	Tanzania, United Republic of (TZ)	1	9
+geo-UA	Ukraine (UA)	1	9
+geo-UG	Uganda (UG)	1	9
+geo-UM	United States Minor Outlying Islands (UM)	1	9
+geo-US	United States (US)	2	11
+geo-UY	Uruguay (UY)	1	9
+geo-UZ	Uzbekistan (UZ)	1	9
+geo-VA	Holy See (Vatican City State) (VA)	1	9
+geo-VC	Saint Vincent and the Grenadines (VC)	1	9
+geo-VE	Venezuela, Bolivarian Republic of (VE)	1	9
+geo-VG	Virgin Islands, British (VG)	1	9
+geo-VI	Virgin Islands, U.S. (VI)	1	9
+geo-VN	Viet Nam (VN)	1	9
+geo-VU	Vanuatu (VU)	1	9
+geo-WF	Wallis and Futuna (WF)	1	9
+geo-WS	Samoa (WS)	1	9
+geo-YE	Yemen (YE)	1	9
+geo-YT	Mayotte (YT)	2	14
+geo-ZA	South Africa (ZA)	2	18
+geo-ZM	Zambia (ZM)	1	9
+geo-ZW	Zimbabwe (ZW)	1	9
