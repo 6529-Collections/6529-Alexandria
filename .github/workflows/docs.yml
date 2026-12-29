@@ -21,6 +21,7 @@ jobs:
           version: "0.11.19"
           enable-cache: false
       - run: python tools/inventory.py
+      - run: python editions/001/verify.py
       - run: uv sync --locked --python 3.12
       - run: uv run --locked --offline python tools/verify.py
       - run: uv run --locked --offline python historical/2017/verify.py
