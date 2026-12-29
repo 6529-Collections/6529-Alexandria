@@ -2,6 +2,8 @@
 
 The first round tests whether two independent teams can find the same collections, measure them in comparable units and explain the differences. The [assessment method](../methodology/README.md) applies to every assignment. This is a plan for future research. No institution named below has agreed to participate.
 
+The [first survey](first-round.md) records the assignments, live checks and remaining questions.
+
 ## Two independent routes
 
 For each country and territory, start with sources in the relevant languages. Cover national, regional and municipal institutions. Include public ministries, schools, archives, libraries, museums, religious bodies, broadcasters, universities, businesses, specialist foundations and community projects. Identify historical jurisdictions and diaspora collections held abroad. Invite people who know the material to review local names, significance and omissions. Record who is represented separately from where a server or institution sits.

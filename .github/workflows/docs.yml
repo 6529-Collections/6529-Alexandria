@@ -29,6 +29,8 @@ jobs:
       - run: uv run --locked --offline python tools/test_record.py
       - run: uv run --locked --offline python tools/demo.py
       - run: uv run --locked --offline python tools/census/test_hash_items.py
+      - run: uv run --locked --offline python census/tools/capacity/test_capacity.py
+      - run: uv run --locked --offline python census/tools/custodian/test_local.py
       - run: uv run --locked --offline python publication/test_record.py
       - run: uv run --locked --offline python publication/test_record.py --vectors
       - uses: foundry-rs/foundry-toolchain@908c540300062bd5a7e473851cdb4282204cee09
