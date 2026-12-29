@@ -8,6 +8,8 @@ Tito’s answer is to publish a dated list of fingerprints while the files are s
 
 Tito conceived Alexandria, made the card, developed the census and receipt methods and published the first lists. Read his [proposal](https://alexandria-check.netlify.app/proposal/) and [working record](collections/README.md).
 
+We expect Alexandria to become an ongoing workstream of the [6529 Network Museum](https://6529.io/museum/network), with Tito leading the artistic and archival work. [Card #593](editions/001.md) starts with Internet Archive video. Tito envisions a [series of Meme Cards](https://6529.io/waves/b38288e6-ca9d-45ce-8323-3dc5e094f04e?serialNo=1783744), each bringing another collection into the record.
+
 ## Try Tito’s example
 
 Tito chose a frame from *Lost Landscapes of Detroit*. With [uv](https://docs.astral.sh/uv/) installed, run this from the repository root.

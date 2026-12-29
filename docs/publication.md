@@ -17,4 +17,6 @@ Keep the original record accessible. Publish the replacement under a new identif
 
 Tito leads the artistic and archival work. Tito and the 6529 maintainers review repository contributions through pull requests. A merge records a software or documentation change. An archive’s endorsement, a Museum acquisition and a payment each need their own evidence.
 
+We expect the Museum’s work on Alexandria to continue across editions. As Tito adds collections, the Museum can help readers trace each edition from the artwork and its funding to the files it covers. The longer task is to keep earlier lists and receipts available and to repeat the checks as archives move or software changes. Each new edition needs its own scope and funding decision.
+
 The proposed public home is the [6529 Network Museum](https://6529.io/museum/network), under `/museum/network/alexandria`. The record and software work independently of that future page.
