@@ -1,6 +1,6 @@
 # Contributing to Alexandria
 
-Anyone can [propose a collection](https://github.com/6529-Collections/6529-Alexandria/issues/new/choose) or check a published list. For a security issue, [report it privately](SECURITY.md).
+Anyone can [propose a collection](https://github.com/6529-Collections/alexandria/issues/new/choose) or check a published list. For a security issue, [report it privately](SECURITY.md).
 
 ## Propose a collection
 
