@@ -43,7 +43,7 @@ jobs:
       - run: uv run --locked --offline python census/tools/custodian/test_local.py
       - run: uv run --locked --offline python publication/test_record.py
       - run: uv run --locked --offline python publication/test_record.py --vectors
-      - uses: foundry-rs/foundry-toolchain@908c540300062bd5a7e473851cdb4282204cee09
+      - uses: foundry-rs/foundry-toolchain@dba66c27052e63476d886f22216e119ba7e615bf
         with:
           version: v1.7.1
       - run: forge fmt --check && forge test
