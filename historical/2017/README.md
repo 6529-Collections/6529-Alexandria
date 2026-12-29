@@ -92,4 +92,6 @@ uv run --locked --offline python historical/2017/inventory.py metadata.json cale
 
 The reader pins the selected file listing as sorted UTF-8 lines containing the Archive SHA-1, a space, decimal byte length, a space, relative path and LF. It checks every file against that inventory before writing a fresh SHA-256 manifest. This check establishes agreement with the deposit. It cannot establish that the Archive collected every eligible file in 2017.
 
+On 29 December 2026 we checked all 39,045 calendar files (87,329,190,541 bytes). Each length and SHA-1 matched the Archive listing. The SHA-256 of the resulting manifest was `33f9a02dbee38fb256fcf22cfb1c77d6802c7a3dd39fa27316238d3427de7cd6`. This date belongs to the mirror audit. The manifest lists one lowercase SHA-256, two spaces, the relative path and LF per file in path order.
+
 The [publication plan](../../docs/plan/publication.md) proposes an onchain path from the artwork to the evidence so the next recovery need not begin with a search through old issue comments.
