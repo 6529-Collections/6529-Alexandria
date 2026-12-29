@@ -45,6 +45,8 @@ A row represents a distinct file fingerprint within a list. One film can have ma
 
 | Task | Start here |
 | --- | --- |
+| Explore the proposed census and how collectors can find the evidence | [Work plan](PLAN.md) |
+| Rehearse the Bitcoin and Ethereum record for the next Alexandria card | [Publication rehearsal](publication/README.md) |
 | Run the census and reproduce the film list format | [Tito’s census and the list builder](tools/census/README.md) |
 | Implement a second reader | [Technical specification, draft v1](SPECIFICATION.md) |
 | Follow the first card’s commitments and spending | [Edition 001](editions/001.md) |
