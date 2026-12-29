@@ -1,0 +1,461 @@
+id	requested_owner	requested_title	scope	source	follow_up	result
+46	Ústřední knihovnické fórum	OAI-PMH metadata harvesters and national metadata services			custody	pending
+59	Crossref	Crossref Timestamp / digital preservation service			collection	pending
+60	Crossref	Crossref DOI resolution and Handle system records			digital access	pending
+75	Food and Agriculture Organization of the United Nations	FAO Digital Library			collection	pending
+80	European Union	Publications Office of the EU — OP Portal			collection	pending
+99	Wikimedia Foundation	Wikimedia on AWS			collection	pending
+119	Musée du Louvre	Collections du département des Antiquités grecques, étrusques et romaines	Louvre Collections database entries for the Département des Antiquités grecques, étrusques et romaines, Musée du Louvre, France, including works in storage or on loan	https://collections.louvre.fr/en/page/apropos	check release	subset
+139	المكتبة الوطنية الأردنية	الإيداع للمنشورات التربوية والكتب المدرسية			custody	pending
+140	الجامعة الأردنية - مكتبة الحسين بن طلال	مجموعة الكتب المدرسية والتربوية			collection	pending
+146	Common Crawl Foundation	Non-English and low-resource web extracts			collection	pending
+152	Wikimedia Deutschland (Wikimedia Germany)	Denkmallisten — Bilder von Kulturdenkmalen (Wiki Loves Monuments Deutschland)			collection	pending
+167	Internet Archive	Wikipedia collection (archive.org details/wikipedia)			collection	pending
+206	Deutsche Digitale Bibliothek	DDB — Film und Fernsehen	DDB “Film & Ton” portal section of the Deutsche Digitale Bibliothek, aggregating German film, video, radio and sound objects from contributing institutions	https://www.deutsche-digitale-bibliothek.de/content/filme/	check release	subset
+213	PCC — Pacific Collection (University of Hawaiʻi)	Pacific Islands audiovisual and radio recordings	Pacific Collection videotapes and audiovisual materials concerning Pacific Islands (Melanesia, Micronesia, Polynesia), physically housed at the Wong Audiovisual Center, University of Hawaiʻi at Mānoa Hamilton Library	https://guides.library.manoa.hawaii.edu/hawaiianpacific/pacificcollection	check release	subset
+219	Australian Museum, Sydney	Collection Explorer — zoological, palaeontological and mineral specimen records	Australian Museum Palaeontology Collection (AM-palaeontology), zoological, palaeontological and mineral-related natural science specimen records, Australian Museum, Sydney; Australia and international material	https://collections.ala.org.au/public/show/co136	check release	subset
+231	Library and Archives Canada	Cartographic and architectural records			custody	pending
+233	Department of Archaeology and Anthropology, University of Cambridge	Digital Interfaces in Archaeology Collection (DIAC)			collection	pending
+248	National Library of Australia	Indigenous Collections (Oral History and Folklore)			digital access	pending
+251	Arquivo Nacional (Brasil)	Acervo do Arquivo Nacional — documentos audiovisuais e sonoros	Digital representatives of moving-image and sound holdings, Arquivo Nacional (Brasil), Rio de Janeiro, Brazil	https://www.gov.br/arquivonacional/pt-br/servicos/copy_of_instrumentos-de-pesquisa/GuiadeFundoseColeesImagensemMovimento.pdf	check release	subset
+287	National Archives of the Netherlands	Archieven van de Koninklijke Nederlandse Stoomboot-Maatschappij (KNSM)	KNSM company archive (toegang 30565) at Stadsarchief Amsterdam, comprising records of the shipping company from 1856–1981 including correspondence, minutes, and passenger lists, with coverage of operations to Suriname, the Caribbean, and the US, but not the archives held by the National Archives of the Netherlands.	https://archief.amsterdam/archives/pdf/30565.ead.pdf	confirm attribution	proposed correction
+313	Národní archiv (Česká republika)	Emigrace a reemigrace (fondy emigrantských spolků)	Archival fond no. 820, Ruské a ukrajinské emigrantské spolky a organizace v ČSR, held by Národní archiv, Czech Republic; description covers 107 émigré associations, 1918–1945, Prague, Poděbrady, Josefov and Terezín.	http://old.nacr.cz/C-fondy/pruv.aspx	check release	subset
+316	Arquivo Histórico Ultramarino (Portugal)	Fundo de Emigração e Colonização			collection	pending
+317	National Archives of the Philippines	Spanish-era and American-period migration and repatriation records			custody	pending
+330	Museu de Arte Moderna do Rio de Janeiro (MAM Rio)	Arquivo Hélio Oiticica (seção de registros sonoros)			collection	pending
+331	Centro de Documentación Musical de Andalucía	Fondo de Música Tradicional			custody	pending
+336	National Archives of Singapore	NewspaperSG	NewspaperSG, National Library Board Singapore's online archive of digitised Singapore newspapers.	https://eresources.nlb.gov.sg/newspapers/FAQ	confirm attribution	proposed correction
+363	National Library of Australia	Trove – Australian Parliamentary Debates			collection	pending
+368	Politecnico di Torino, Biblioteca e Archivio Storico	Fondo architettura e urbanistica			collection	pending
+371	Fondazione CRT, Archivio Storico	Archivio edilizia e territorio			collection	pending
+372	Museo Civico di Alessandria	Raccolte cartografiche e planimetrie storiche			collection	pending
+391	Národný dopravný informačný systém (NDIC) / Slovenská správa ciest	Open transport data SR – cestovné poriadky a dopravné mapy			custody	pending
+395	Deutsche Nationalbibliothek and contributing libraries	Deutsche Digitale Bibliothek			collection	pending
+402	Bodleian Libraries, University of Oxford	Openn/ Digital Bodleian educational manuscripts and printed books			collection	pending
+404	National Library of Australia	Trove – Australian school textbooks			collection	pending
+405	National Library of New Zealand	Papers Past / National Library school textbooks	Papers Past Books collection, National Library of New Zealand; digitised New Zealand books in English and te reo Māori, including the 19th-century Ngā Tānga Reo Māori material; online access for New Zealand and Pacific historical material	https://natlib.govt.nz/collections/a-z/papers-past	check release	subset
+413	U.S. Census Bureau	Manufacturing and Mining Censuses			collection	pending
+445	National Virtual Observatory (NVO) / US Virtual Astronomical Observatory legacy archives	NVO Registry and legacy VO services			collection	pending
+449	Fermi National Accelerator Laboratory	Fermilab Scientific Computing data and document repositories			collection	pending
+456	Arxiu Històric d'Andorra	Fons fotogràfic històric	Arxiu fotogràfic search catalogue, Arxiu Nacional d'Andorra (also known as Arxiu Històric d'Andorra), Andorra	https://www.govern.ad/ca/tematiques/cultura-i-esports/arxiu-nacional/cerca-a-l-arxiu-nacional/audiovisual-fotografic-i-sonor/cercador-arxiu-fotografic	check release	subset
+458	Universitat d'Andorra	Repositori institucional de recerca			collection	pending
+461	National Archives of the United Arab Emirates (الأرشيف الوطني)	الذاكرة الوطنية / National Memory collections			collection	pending
+462	National Library and Archives of the UAE — Centre for Preservation and Conservation	Microfilm and digitised press holdings (الصحف الإماراتية)			collection	pending
+465	Sharjah Museums Authority	Sharjah Heritage Museum and maritime heritage collections			collection	pending
+466	Dubai Culture and Arts Authority — Dubai Public Library / Al Shindagha Museum	Al Shindagha Museum oral history and Dubai heritage collections			custody	pending
+474	Afghanistan Information Management Services (AIMS)	AIMS Afghanistan Data and Maps			custody	pending
+478	Internet Archive (for contrast only)	Afghanistan-related Internet Archive collections			collection	pending
+481	Museum of Antigua and Barbuda	Museum of Antigua and Barbuda collection			collection	pending
+484	Antigua and Barbuda Public Library	Antigua and Barbuda newspapers and serials			digital access	pending
+489	Anguilla National Archives	Anguilla government and constitutional records	EAP596/1 'Court House [1751-1978]': digitised king's bench records, Sombrero Island lighthouse ledgers, twelve wills and one 1978 Democrat newspaper issue; originals held at the Anguilla Court House Complex, Anguilla	https://eap.bl.uk/collection/EAP596-1	confirm attribution	proposed correction
+491	Anguilla Public Library Service	Caribbean and Anguillan publications collection			digital access	pending
+493	Anguilla Broadcasting Corporation	Anguilla Broadcasting Corporation news and programme archive			custody	pending
+503	Arkivi i Shtetit për Dokumentet e Kongresit të Lushnjës	Dokumentet e Kongresit të Lushnjës			custody	pending
+505	Drejtoria e Përgjithshme e Arkivave	Regjistri i fondeve arkivore			collection	pending
+507	Հայաստանի ազգային արխիվ (National Archives of Armenia)	Հայաստանի ազգային արխիվի թվային տեղեկատու / National Archives of Armenia digital catalogue and fonds			collection	pending
+518	Universidade Agostinho Neto	Colecção de estudos e publicações sobre história e sociedade angolana			collection	pending
+528	Scott Polar Research Institute, University of Cambridge	SPRI Museum and Archives polar collections	Scott Polar Research Institute Picture Library catalogue (Universality of Cambridge), digitised polar photographs including Antarctica and Arctic expeditions	https://www.spri.cam.ac.uk/picturelibrary/catalogue/	check release	subset
+533	Archivo General de la Nación Argentina	Archivo Intermedio			custody	pending
+546	Bishop Museum — Library and Archives	Pacific Islands Photograph and Manuscript Collections (American Samoa series)			collection	pending
+549	Internet Archive	American Samoa-related items (metadata search)			custody	pending
+572	Stichting Monumentenfonds Aruba	Monumenten Aruba - kadaster en bouwhistorische dossiers			collection	pending
+576	Koninklijke Bibliotheek (Nederland)	Aruba in de KB-catalogus / Caraïbische collectie			collection	pending
+579	Mariehamns stadsbibliotek	Ålandica-samlingen			collection	pending
+583	Ålands kulturdelegation	Kulturarvsprojektens digitala samlingar			collection	pending
+584	Ålands hembygdsförbund	Hembygdsföreningarnas arkiv			collection	pending
+585	Riksarkivet (Finland)	Åland-related arkiv handlingar	Åland parish church books (Brändö, Eckerö, Finström, Föglö, Hammarland) from earliest to ca 1870, digitized; custodianship: National Archives of Finland (Riksarkivet) via Astia; coverage Åland Islands, Finland	https://www.arkivet.ax/sv/vara-arkiv-och-samlingar/digitalt-material/alandska-kyrkobocker	check release	subset
+601	Zemaljski muzej Bosne i Hercegovine	Zbirka Zemaljskog muzeja Bosne i Hercegovine (dokumentacija i publikacije)			collection	pending
+605	National Library Service of Barbados	Barbados Collection (Barbadiana) at the National Library			collection	pending
+613	National Archives of Bangladesh	বাংলাদেশ জাতীয় আর্কাইভস — Historical Records / Government Files			digital access	pending
+620	Centre for Policy Dialogue (CPD) Library	CPD Library and Research Repository			collection	pending
+633	Burkina Faso — Centre national de la recherche scientifique et technologique (CNRST)	Dépôt institutionnel du CNRST (thèses et publications)	Bibliothèque Numérique CNRST, CNRST Burkina Faso institutional repository, Burkina Faso	https://www.cnrst.bf/bibliotheque	check release	subset
+634	Université Joseph Ki-Zerbo — Bibliothèque universitaire centrale	Mémoires et thèses de l'Université Joseph Ki-Zerbo	Bibliothèque Universitaire Centrale, Université Joseph Ki-Zerbo, Ouagadougou, Burkina Faso — on-site documentation room holding specialized print-periodical, thesis, and dissertation materials; online access is described generally, with no specific digital collection identified	https://biblio-ujkz.com/	check release	subset
+635	Bibliothèque nationale du Burkina Faso (BNBF)	Fonds patrimonial et numérisé de la Bibliothèque nationale			digital access	pending
+637	Ministère de l'Éducation nationale — Direction des études et de la planification	Rapports et annuaires statistiques de l'éducation			collection	pending
+639	Museum national / Musée national du Burkina Faso	Collections documentaires et photographiques du patrimoine culturel			digital access	pending
+655	الأرشيف الوطني البحريني	الوثائق الوطنية			collection	pending
+661	Musée Vivant (Bujumbura)	Fonds documentaire et photographique du Musée Vivant			collection	pending
+666	Bibliothèque Nationale du Burundi / Archives nationales (fonds sonores)	Fonds audio de la radio nationale et enregistrements patrimoniaux burundais			collection	pending
+668	Bibliothèque nationale du Bénin	Collection patrimoniale de la Bibliothèque nationale du Bénin			collection	pending
+670	Musée du quai Branly – Jacques Chirac	Collections du Bénin / ancien Dahomey			collection	pending
+671	Musée historique d'Abomey	Collections documentaires du Musée historique d'Abomey			digital access	pending
+675	Institut de Recherche pour le Développement (IRD)	Archives scientifiques et photographiques sur le Bénin			custody	pending
+690	Bermuda National Trust	Historic buildings and properties archive			digital access	pending
+693	Carnegie Library (Bermuda) / Bermuda National Library	Bermuda Government Gazette and official notices			collection	pending
+698	Universiti Brunei Darussalam Library	Koleksi Universiti Brunei Darussalam	Bruneiana Digital Collection, a digitized collection of Bruneiana books, manuscripts, proceedings, dissertations, newspapers, and photographs, held by Universiti Brunei Darussalam Library in Brunei Darussalam	https://slidetodoc.com/sharing-the-experience-in-managing-the-bruneiana-digital/	check release	subset
+700	Muzium Teknologi Melayu, Brunei Darussalam (Malay Technology Museum)	Koleksi Muzium Teknologi Melayu			collection	pending
+703	Archivo y Biblioteca Nacionales de Bolivia (ABNB)	Fondo Prehispánico y Colonial (ABNB)			collection	pending
+704	Archivo y Biblioteca Nacionales de Bolivia (ABNB)	Fondo República			collection	pending
+711	Archivo de la Asamblea Legislativa Plurinacional de Bolivia	Actas y debates parlamentarios			collection	pending
+712	Nationaal Archief Caribisch Nederland	Archief van het Openbaar Lichaam Bonaire			custody	pending
+718	UNESCO Memory of the World Register	Dutch Caribbean documentary heritage inscriptions			geography	pending
+719	Caribbean Digital Library / Digital Library of the Caribbean (dLOC)	Bonaire, Sint Eustatius and Saba materials			collection	pending
+732	Bahamas National Trust	Bahamas National Trust protected areas and natural history records	Field Guides and Fact Sheets collection at Bahamas National Trust, Bahamas coverage	https://bnt.bs/fact-sheets-and-field-guides/	check release	subset
+738	Caribbean Community (CARICOM) Secretariat / regional institutions	Caribbean regional documentation on The Bahamas			collection	pending
+748	Kartverket (Norwegian Mapping Authority)	Bouvetøya topographic map series and geodetic/place-name records			custody	pending
+750	Norsk Polarinstitutt (Norwegian Polar Institute)	Historical expedition photographs and reports, Bouvetøya area			collection	pending
+751	Nasjonalbiblioteket (National Library of Norway)	Norwegian newspapers and periodicals covering Bouvetøya expeditions and annexation			collection	pending
+777	Belize Archives and Records Service, Department of the Prime Minister and Cabinet	Government of Belize official gazettes and records			collection	pending
+797	National Library of Australia	Trove - Cocos (Keeling) Islands			collection	pending
+801	Australian Institute of Aboriginal and Torres Strait Islander Studies	Cocos Malay cultural collection			collection	pending
+804	Institut National des Archives du Congo (INACO)	Fonds de l'Institut national des archives du Congo			collection	pending
+805	Université de Kinshasa – Bibliothèque Centrale	Collection de thèses et mémoires de l'Université de Kinshasa	Répertoire des thèses, DEA et DES défendus de l'Université de Kinshasa, tenu par l'OIPR – Outil d'Inventaire et de Planification de la Recherche (Cellule d'Appui à la Recherche), RDC	https://www.unikin.ac.cd/nos-theses	confirm attribution	proposed correction
+810	Archive.org (Internet Archive)	Democratic Republic of the Congo collections on Internet Archive			collection	pending
+814	Ministère de l'Éducation nationale (RCA), Direction des archives pédagogiques	Fonds des manuels scolaires et programmes officiels centrafricains			collection	pending
+817	Église catholique en RCA, Archidiocèse de Bangui	Archives diocésaines et publications de l'Archidiocèse de Bangui			collection	pending
+820	Bibliothèque nationale du Congo (BNC)	Fonds patrimonial numérisé (collection nationale)			collection	pending
+823	Institut national de recherche en sciences sociales (INRSS)	Archives de recherche en sciences sociales congolaises			custody	pending
+825	Radio Congo / Télé Congo (archives audiovisuelles)	Archives audiovisuelles de la radiodiffusion et télévision nationales			collection	pending
+828	Bibliothèque nationale de France (BnF) – collections Afrique	Fonds Congo (AEF) numérisé			collection	pending
+844	Ministère de l'Éducation nationale et de l'Alphabétisation	Archives pédagogiques et scolaires			collection	pending
+865	Archives Nationales du Cameroun	Fonds des Archives Nationales du Cameroun			digital access	pending
+873	Université de Buea	Institutional repository – Cameroonian studies			collection	pending
+876	国家档案局	中国档案资讯网数字档案资源			collection	pending
+882	中国社会科学院图书馆	中国社会科学院图书馆特色资源			collection	pending
+883	Archivo General de la Nación de Colombia	Archivo Histórico Digital	DATAVIVA, the Archivo General de la Nación de Colombia's digital consultation section for digitized historical documents, hosted at dataviva.archivogeneral.gov.co	https://dataviva.archivogeneral.gov.co/	confirm attribution	proposed correction
+889	Archivo General de la Nación de Colombia	Archivo Virtual de los Derechos Humanos	Archivo Virtual de los Derechos Humanos y Memoria Histórica; Centro Nacional de Memoria Histórica (CNMH), Dirección de Archivo de los Derechos Humanos (DADH), Colombia.	https://archivodelosddhh.gov.co/	confirm attribution	proposed correction
+899	Centro de Investigación y Documentación en Ciencias Sociales (CIDCSO) / Universidad de Costa Rica	Documentación de ciencias sociales			custody	pending
+908	Fundación Antonio Núñez Jiménez de la Naturaleza y el Hombre	Archivo Núñez Jiménez			custody	pending
+917	Koninklijke Bibliotheek (Nederland)	Collectie Curaçao en de Nederlandse Antillen			collection	pending
+929	Κυπριακή Βιβλιοθήκη	Ψηφιακή Βιβλιοθήκη «Αίγλη»			collection	pending
+930	Τμήμα Αρχαιοτήτων Κύπρου	Αρχαιολογικά Μουσεία Κύπρου – Ψηφιακές Συλλογές			collection	pending
+934	Τράπεζα Κύπρου – Πολιτιστικό Ίδρυμα	Πολιτιστικό Ίδρυμα Τράπεζας Κύπρου – Αρχειακές Συλλογές	Manuscripts and Rare Books Collection (Συλλογή Χειρογράφων και Παλαιτύπων) of the Bank of Cyprus Cultural Foundation in Nicosia, Cyprus; physical collection with catalogue description, no online digital collection of the manuscripts identified.	https://boccf.org/el-gr/boccf/museums-collections/sulloge-spanion-kai-palaion-ekdoseon/	check release	subset
+939	Národní archiv	Digitální archiv Národního archivu (e-Archiv)	Digitální badatelna Národního archivu, a joint publication portal of the National Archives, the State Regional Archives in Litoměřice, and the Provincial Archives in Opava; archival finding aids and digitized archival material, Czechia	https://digitalnibadatelna.nacr.cz/	confirm attribution	proposed correction
+940	Národní filmový archiv	Národní filmový archiv – digitální sbírky	Videoarchiv Národního filmového archivu (videoarchiv.nfa.cz/katalog): Národní filmový archiv, Czech Republic; public catalogue of records and video previews for audiovisual works outside cinema	https://videoarchiv.nfa.cz/katalog/	check release	exact
+958	Institut des Sciences Humaines, Centre d'études et de recherche de Djibouti (CERD)	Études et travaux sur la société et le patrimoine djiboutiens			collection	pending
+962	Office national du tourisme de Djibouti	Publications et documentation officielle sur le patrimoine et le tourisme			collection	pending
+982	Archivo Histórico de Santiago	Fondo Municipal			collection	pending
+985	Archivo General de la Nación (AGN)	Colección de Fotografías Históricas			collection	pending
+993	Office national des archives (Algérie)	Archives administratives et registres d'état civil historiques			collection	pending
+995	Institut national de recherche agronomique d'Algérie (INRAA)	Documentation agronomique et publications			collection	pending
+996	Centre national de documentation, de la presse et de l'information (CNDPI)	Archives de la presse nationale			collection	pending
+1012	Tallinna Linnaarhiiv	Tallinna Linnaarhiivi digitaalne kogu	"Tallinn City Archives address-sheet collection, TLA.1376 ""Aadresslehed ja majaraamatud"", Estonia"	https://www.tallinn.ee/et/arhiivindus/arhiiviaines-veebis	check release	subset
+1020	Egyptian Ministry of Culture	Cultural heritage digitization collections	Egypt Digital Heritage Platform, jointly implemented by Egypt's Ministry of Communications and Information Technology and Ministry of Culture, Egypt	https://mcit.gov.eg/Ar/Media_Center/Press_Room/Press_Releases/67026	check release	subset
+1032	Research and Documentation Centre, Asmara (RDC)	Eritrean independence and civil war archival collections			collection	pending
+1034	Eritrean Research and Documentation Centre (Amsterdam)	EPLF and Eritrean diaspora archival materials			custody	pending
+1042	Centro Documental de la Memoria Histórica	PARES			collection	pending
+1043	Arxiu Nacional de Catalunya	Arxiu Nacional de Catalunya digital			collection	pending
+1047	Ethiopian Ministry of Culture and Tourism / Authority for Research and Conservation of Cultural Heritage (ARCCH)	ARCCH Manuscript and Heritage Records			custody	pending
+1050	British Library	Ethiopian and Eritrean Manuscripts Collection			collection	pending
+1054	World Bank Group Archives	Ethiopia Country Office and Project Records			collection	pending
+1064	National Archives of Fiji (Te Whare Pūranga o Fīji / Fiji National Archives)	Fiji National Archives digitised records and Fiji Collections			collection	pending
+1067	National Library of Fiji	Fiji Collection, National Library of Fiji			collection	pending
+1076	British Antarctic Survey	BAS Falkland Islands and South Atlantic collections			digital access	pending
+1094	Ljóðbókasavn Føroya	Ljóðbókasavn Føroya			collection	pending
+1095	Landsskjalasavnið	Landsskjalasavnið			collection	pending
+1096	Kringvarp Føroya	Kringvarp Føroya - Sjónvarp og Útvarp	Kringvarpssavnið, the radio and television archive of Kringvarp Føroya, Faroe Islands	https://kvf.fo/umkvf/taenasta/kringvarpssavnid	check release	exact
+1098	Tórshavnar Býráð	Tórshavnar Býráð - skjalasavn			collection	pending
+1099	Grønlands Nationalmuseum og Arkiv	Grønlands Nationalmuseum og Arkiv - Færø-relaterede samlinger			collection	pending
+1100	Archives nationales de France	Archives de l'État civil (et nos bases de données)			collection	pending
+1110	Institut de Recherche en Écologie Tropicale (IRET)	Collections scientifiques et publications de l'IRET			collection	pending
+1111	Université Omar Bongo	Thèses et mémoires de l'Université Omar Bongo			collection	pending
+1113	Direction Générale des Archives et de la Documentation (Ministère de la Culture)	Fonds documentaire de la Direction Générale des Archives			collection	pending
+1114	Centre National de la Recherche Scientifique et Technologique (CENAREST)	Rapports et publications du CENAREST	Les Editions du CENAREST (CENAREST Editions) digital publications and online journal Science Sud, published by CENAREST's Editions service in Libreville, Gabon.	https://cenarest-gabon.org/fonctionnement-editions/	check release	subset
+1129	The National Library of Jamaica	Grenada and Windward Islands ephemera and newspapers			collection	pending
+1130	საქართველოს ეროვნული ბიბლიოთეკა	ქართული წიგნის ეროვნული ბიბლიოგრაფია			digital access	pending
+1140	Bibliothèque nationale de France (BnF)	Gallica — documents relatifs à la Guyane			collection	pending
+1141	Archives nationales d'outre-mer (ANOM)	Fonds de la Guyane (série géographique et administrative)			collection	pending
+1146	Archives départementales de la Guyane (service territorial)	Archives communales et état civil numérisé de la Guyane			collection	pending
+1155	Guernsey Post / States of Guernsey	Guernsey philatelic and postal history reference collections			custody	pending
+1167	Gibraltar Museum	Gibraltar Museum archive and photograph collections			digital access	pending
+1169	Gibraltar Heritage Trust	Gibraltar Heritage Trust records	Gibraltar Heritage Trust's own collection, including its Gibraltar-related reference library and scanned historic Ordnance Survey maps of Gibraltar, held by the Gibraltar Heritage Trust in Gibraltar	https://gibraltarheritagetrust.org.gi/uploads/documents/inline/pdf/annual-report-2016.pdf	check release	subset
+1178	Dansk Polar Center / Grønlandsforskningscenter (Arctic research collections)	Greenland expedition reports and polar research papers			custody	pending
+1179	Kalaallit Nunaanni Nunaqarfiit / Greenlandic municipalities (central municipal archives)	Kommunale arkivalier (municipal archival records)			custody	pending
+1184	National Archives of The Gambia	Gambian National Archives holdings (colonial and post-independence government records)			digital access	pending
+1188	Gambia National Commission for UNESCO	Gambian documentary heritage and intangible heritage documentation	NCAC National Digital Archive: Research and Documentation Division (RDD) oral archives digitized in cooperation with University of Hamburg; major coverage Gambia, Senegambia, Guinea-Conakry and Mali/Guinea-Bissau	https://ncac-national-digital-archive.blogs.uni-hamburg.de/	check release	subset
+1205	Musée départemental de la Guadeloupe	Collections du Musée départemental de la Guadeloupe			digital access	pending
+1208	Institut national de l'audiovisuel (INA)	Fonds audiovisuel Guadeloupe			collection	pending
+1232	The National Archives (Kew, UK)	Colonial Office and Foreign Office records relating to South Georgia and the South Sandwich Islands			collection	pending
+1246	Museo Nacional de Arqueología y Etnología	Documentación arqueológica y etnográfica			digital access	pending
+1258	Instituto Nacional de Estudos e Pesquisa (INEP), Bissau	Acervo documental e publicações do INEP/CEA (Centro de Estudos Africanos)			collection	pending
+1261	Biblioteca Nacional de Portugal	Coleção de obras impressas sobre a Guiné Portuguesa e a Guiné-Bissau			collection	pending
+1266	University of Guyana Library	Guyanaana Collection			collection	pending
+1268	Archives and Records Management Unit, Ministry of the Presidency	Government of Guyana records			collection	pending
+1284	National Library of Australia	Heard Island and McDonald Islands Library Collection			collection	pending
+1285	National Archives of Australia	Heard Island and McDonald Islands Government Records			collection	pending
+1287	State Library of Tasmania	Heard Island and McDonald Islands Tasmanian Collection			collection	pending
+1289	Biodiversity Heritage Library	Heard Island and McDonald Islands Biodiversity Literature			collection	pending
+1290	World Data Center for Biodiversity and Ecology	Heard Island and McDonald Islands Species Occurrence Records			collection	pending
+1292	Archivo Nacional de Honduras	Fondo Documental Histórico			custody	pending
+1333	Badan Pusat Statistik (BPS)	Publikasi Statistik dan Sensus	BPS Digital Library (Perpustakaan Digital Badan Pusat Statistik), BPS, Indonesia; publication collection including census publications	https://perpustakaan.bps.go.id/digilib/	check release	exact
+1335	Dinas Perpustakaan dan Kearsipan Provinsi DKI Jakarta	Koleksi Digital Jakarta (Jakarta Digital Collections)	iJakarta digital book collection of Dinas Perpustakaan dan Kearsipan Provinsi DKI Jakarta, Indonesia	https://dispusip.jakarta.go.id/storage/buku/perpustakaan/a0fd7b52-d2ac-409f-a5aa-35515ed6b847.pdf?version=	check release	subset
+1354	מכון התקנים הישראלי / ארכיונים ציבוריים (Israel State Archives)	תיקי ממשלה			collection	pending
+1374	The National Archives (UK)	Chagossian Voices / Chagos Refugees Group archive material held by UK archives			collection	pending
+1377	US National Archives and Records Administration	Defense Department records on naval support facility Diego Garcia	Records of the Office of the Secretary of Defense Combined Military Service Digital Photographic Files, National Archives at College Park - Still Pictures (US National Archives and Records Administration); single aerial photograph, Diego Garcia, British Indian Ocean Territory, 1998.	https://dp.la/item/4612bfcaf8b25803d08f53f4b0919e5c	check release	subset
+1382	المكتبة الوطنية العراقية	المجموعات الرقمية للمكتبة الوطنية العراقية			collection	pending
+1383	دار الكتب والوثائق الوطنية العراقية	الوثائق الرسمية العراقية			digital access	pending
+1384	الهيئة العامة للآثار والتراث	سجلات التراث الأثري العراقي			digital access	pending
+1420	States of Jersey	Jersey Archive (Archives and Records Service)	States of Jersey – Records of Parliament, Government and Public Services; held by Jersey Archive, Jersey Heritage, for records created by the States of Jersey and covering Jersey	https://catalogue.jerseyheritage.org/states-of-jersey/	check release	subset
+1422	Jersey Museums / Jersey Heritage	Collections photographiques et audiovisuelles des musées de Jersey / Jersey Museums Photographic and Audiovisual Collections	Jersey Heritage Online Catalogue: archival and photographic collections cared for by Jersey Heritage and Société Jersiaise, with digital copies where available; not exclusively Jersey Museums audiovisual collections.	https://catalogue.jerseyheritage.org/helpwithsearches/	check release	subset
+1426	Archives nationales / Bibliothèque nationale de France (external holders)	Collections jersiaises détenues hors de l'île / Jersey-related holdings in external national collections			collection	pending
+1428	National Library of Jamaica	Jamaica Gleaner Archives			custody	pending
+1437	مركز التوثيق الملكي الأردني الهاشمي	مجموعة الوثائق الملكية الهاشمية	Royal Hashemite Documentation Center's own archival holdings, including digitized Hashemite and Jordanian documents, manuscripts, photographs and recordings, Jordan	https://www.rhdc.jo/ar/%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2/	check release	subset
+1439	جامعة اليرموك	مكتبة الحسين بن طلال - المجموعات الرقمية			collection	pending
+1440	جامعة الأردن	المستودع الرقمي لجامعة الأردن			collection	pending
+1441	الجامعة الهاشمية	المستودع الرقمي للجامعة الهاشمية	Theses collection in the Hashemite University Library digital portal, Jordan	https://hu-coe.app.deepknowledge.io/InnerPages/ListDocumentsInner?fldrid=&refresh=0a865819-5f88-446f-b3c9-fa2bc0617586	check release	subset
+1443	دائرة الآثار العامة الأردنية	أرشيف الآثار الأردنية			collection	pending
+1466	Кыргыз Республикасынын улуттук архив кызматы	СССР дооруна чейинки жана совет мезгилиндеги документтер фонду			digital access	pending
+1477	Bibliothèque nationale de France (BnF)	Fonds indochinois — Cambodge			collection	pending
+1484	University of Hawaiʻi at Mānoa Library	Pacific Collection			collection	pending
+1485	Library and Archives Canada	Department of External Affairs / Pacific files			collection	pending
+1492	Centre national de documentation et de recherche scientifique (CNDRS), Musée national	Collections du Musée national et documentation CNDRS sur le patrimoine comorien			collection	pending
+1493	Université des Comores, bibliothèque universitaire	Mémoires, thèses et travaux universitaires comoriens			collection	pending
+1502	Basseterre Public Library	Saint Kitts and Nevis legal deposit and local history collection			collection	pending
+1506	Ministry of Education, Saint Kitts and Nevis	Education sector reports and school publications	Education Sector Plan 2017–2021 and general Ministry of Education publications, Ministry of Education, Saint Kitts and Nevis	https://www.education.gov.kn/publications/	check release	subset
+1509	조선로동당출판사 (Workers' Party of Korea Publishing House) via 조선외국문출판사 (Foreign Languages Publishing House)	조선의 노래 / Song of Korea and DPRK e-library titles			custody	pending
+1516	Internet Archive	Korean War and DPRK-related web and text collections	Internet Archive item DPRKTexts, a collection of Korean-language DPRK course materials and textbooks, apparently of DPRK origin, hosted by Internet Archive	https://archive.org/details/DPRKTexts	check release	subset
+1534	بيت ديكسون (Dickson House Cultural Center)	أرشيف بيت ديكسون (Dickson House Archive)			collection	pending
+1537	Cayman Islands Department of Tourism / national museum partner	Cayman Islands historical photographs and postcards	CINA Photographic Collections catalogue, Cayman Islands National Archive (CINA), Cayman Islands; catalogue listed for public access only	https://gov.ky/web/cina/our-services	confirm attribution	proposed correction
+1542	Cayman Islands Maritime Authority / port records	Cayman Islands maritime and shipping records			collection	pending
+1545	Қазақстан Республикасы Орталық мемлекеттік архиві	Орталық мемлекеттік архив қорларының электрондық каталогы			digital access	pending
+1549	Қазақстан Республикасының Ұлттық архиві	Фотоқұжаттар мен киноқұжаттар коллекциясы			collection	pending
+1562	الجامعة الأميركية في بيروت / American University of Beirut Libraries	جمعية النهضة النسائية / Women's Renaissance Association Collection			geography	pending
+1563	المكتبة الوطنية اللبنانية / Lebanese National Library	التراث الصحفي اللبناني / Lebanese Periodicals Collection	Pre-1975 inventory of 5,661 periodicals held by the Lebanese National Library, Lebanon; records were made in Microsoft Excel and later catalogued in Berytos.	http://bnl.gov.lb/English/collectionsCatalogage.html	check release	subset
+1566	الجامعة اللبنانية / Lebanese University	المجموعات الرقمية للجامعة اللبنانية / Lebanese University Digital Collections			collection	pending
+1567	متحف بيروت الوطني / National Museum of Beirut	مجموعة الصور التاريخية / Historical Photographs Collection			collection	pending
+1568	أرشيف الصور في الجامعة اللبنانية / Lebanon Image Archive	الصور التاريخية اللبنانية / Historical Images of Lebanon			collection	pending
+1570	جمعية العناية الصحية الاجتماعية / Social Welfare Society	أرشيف الجمعية / Society Archive			collection	pending
+1572	University of the West Indies, Cave Hill Campus	West Indies Collection, Saint Lucia materials			collection	pending
+1575	The National Archives (UK)	Colonial Office: Saint Lucia correspondence and registers	Colonial Caribbean (AM Digital), digitised CO 253 St. Lucia correspondence, source archive The National Archives, UK; coverage 1624–1872, module limits apply	https://www.amdigital.co.uk/collection/colonial-caribbean	check release	subset
+1576	Smithsonian Institution	Saint Lucia materials in Smithsonian collections and libraries	Richard E. Blackwelder Papers, Smithsonian Institution Archives, Saint Lucia field journal (1936)	https://siarchives.si.edu/collections/fbr_item_modsi2403	check release	subset
+1591	University of Peradeniya Library	Sri Lanka Historical Newspapers & Ceylon Periodicals (Peradeniya e-Repository)			collection	pending
+1596	University of Colombo / Sri Lanka Folklore Archive	Sri Lanka Folklore and Oral History Collections			collection	pending
+1597	National Archives of Sri Lanka	Ceylon Land Registry and Land Settlement Records			collection	pending
+1603	Liberia National Archives / CNDRA	Liberian Constitutional and Treaty Documents			custody	pending
+1607	Lesotho National Library Service	Lesotho National Bibliography / legal deposit publications			collection	pending
+1609	National University of Lesotho Library	Lesotho research and theses collection			collection	pending
+1611	Lesotho National Library Service	Newspaper and periodical holdings of Lesotho			collection	pending
+1615	Lesotho National Library Service / National Archives (joint holdings)	Lesotho government gazettes and official publications			collection	pending
+1616	Lietuvos nacionalinė Martyno Mažvydo bibliangoteka	Lietuvos integralios bibliotekų informacijos sistemos (LIBIS) skaitmeninės kolekcijos / e-paveldas			collection	pending
+1617	Lietuvos nacionalinis archyvas	Lietuvos valstybės istorijos archyvo skaitmenizuoti fondai / ARDONAS			collection	pending
+1629	Archives nationales du Luxembourg (ANLux)	Fonds audiovisuels et photographiques (public access copies)			collection	pending
+1643	دار الكتب الوطنية - الهيئة العامة للمراكز الثقافية (طرابلس)	خزانة المخطوطات والكتب النادرة			custody	pending
+1645	مكتبة الجامعة الليبية / جامعة طرابلس	مجموعة الرسائل الجامعية والدوريات الليبية			collection	pending
+1646	الهيئة العامة للأوقاف والشؤون الإسلامية (طرابلس)	مخطوطات ووثائق الأوقاف	Libyan Centre for Manuscripts, Documents and Islamic Research digital manuscript catalogue records labelled Awqaf collection, Libya; not the General Authority for Awqaf library itself.	https://lcmr.ly/public_manuscripts.php	confirm attribution	proposed correction
+1648	دارة محفوظات بنغازي / مركز البحوث والدراسات الليبية	وثائق الإدارة المحلية والصحف الليبية	Arabic-Local Documents Unit of the Libyan Center for Archives and Historical Studies (Tripoli, Libya); local historical documents and personal/economic/social files, not a digital collection and not the Benghazi Archives Administration.	https://lcahs.ly/%d9%88%d8%ad%d8%af%d8%a9-%d8%a7%d9%84%d9%88%d8%ab%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a%d8%a9	confirm attribution	proposed correction
+1649	المكتبة الوطنية الليبية (إن وجدت) / وزارة الثقافة	الإيداع القانوني والمطبوعات الليبية			digital access	pending
+1652	المكتبة الوطنية للمملكة المغربية	التراث الوطني الرقمي (البوابة الوطنية للتراث الثقافي)	Moroccan Digital Library (BNM), digitized collections, held by Bibliothèque Nationale du Royaume du Maroc, Morocco	https://www.bnrm.ma/bnrm/bibliotheque/nos-collections/collections-num%C3%A9ris%C3%A9es/fonds-numerises.html	check release	exact
+1655	Direction des Archives et de la Bibliothèque du Palais princier	Bibliothèque du Palais princier – fonds ancien	Annuaire officiel de la Principauté de Monaco digital collection, digitized from the holdings of the Archives et Bibliothèque du Palais princier, completed with SCADA and Médiathèque de Monaco copies; online coverage 109 print editions 1877–2004 plus electronic editions from 2011.	https://culture.mc/thematiques/patrimoine-ecrit-graphique	check release	subset
+1660	Direction de l'Architecture et du Patrimoine, Principauté de Monaco	Inventaire du patrimoine architectural et urbain de Monaco			collection	pending
+1662	Centre Scientifique de Monaco	Archives scientifiques du Centre Scientifique de Monaco			collection	pending
+1665	Agenția Națională a Arhivelor	Arhivele Naționale Filmice/Video (filială)			custody	pending
+1669	Biblioteca Națională a Republicii Moldova	Depozitul Legal Digital (publicații periodice)			collection	pending
+1678	Muzički centar Crne Gore	Muzička arhiva i izdanja			collection	pending
+1679	Crnogorska kinoteka	Filmski fond Kinoteke Crne Gore			digital access	pending
+1682	Archives territoriales de Saint-Martin, Marigot	Fonds des archives territoriales — conseil territorial et administration locale			digital access	pending
+1683	Archives départementales de la Guadeloupe, Basse-Terre	Série géographique — dossiers de la dépendance de Saint-Martin			custody	pending
+1688	Archives diplomatiques (Centre des archives diplomatiques), Nantes/La Courneuve	Fonds Antilles / Saint-Martin — correspondance consulaire et politique			collection	pending
+1691	Bibliothèque Nationale de Madagascar	Collections numérisées de la Bibliothèque Nationale (imprimés malgaches et périodiques)			digital access	pending
+1692	Musée d'Art et d'Archéologie, Université d'Antananarivo	Collections archéologiques et ethnographiques du Musée d'Art et d'Archéologie			custody	pending
+1697	Anglican Church of Madagascar / Église Anglicane Malgache	Archives diocésaines et registres paroissiaux historiques			collection	pending
+1704	Internet Archive	Marshall Islands government and NGO documents (aggregated scans)			collection	pending
+1711	Институт за национална историја	Архивски фондови и збирки			collection	pending
+1712	Македонска академија на науките и уметностите	Изданија на МАНУ	Publications of the Research Center for Areal Linguistics, Macedonian Academy of Sciences and Arts, North Macedonia	https://drmj.manu.edu.mk/	check release	subset
+1715	Музеј на Македонија	Археолошка збирка			collection	pending
+1717	Bibliothèque nationale du Mali	Fonds des manuscrits arabes et ajami			custody	pending
+1720	Bibliothèque nationale du Mali	Fonds bibliographique national (imprimés maliens)			digital access	pending
+1728	Department of Historical Research and National Library (သမိုင်းသုတေသနနှင့် အမျိုးသားစာကြည့်တိုက်ဌာန)	Myanmar Historical Documents and Inscriptions Collection			collection	pending
+1729	Yangon University of Distance Education Library (ရန်ကုန်တက္ကသိုလ် ဝေးသင် ပညာရေး စာကြည့်တိုက်)	Burmese Educational Course Materials and Examination Papers	Yangon University of Distance Education (YUDE) Library, Kamayut Township, Yangon, Myanmar; physical collection of university correspondence course textbooks, study guides, and old examination questions	https://www.yude.edu.mm/library	check release	subset
+1733	Myanmar Institute of Theology Library (မြန်မာနိုင်ငံ ဓမ္မပညာတက္ကသိုလ် စာကြည့်တိုက်)	Burmese Christian Texts and Theological Periodicals Collection			collection	pending
+1741	Монголын Газар Зүйн Нийгэмлэг / map holdings via National Library of Mongolia	Монголын газрын зургийн цуглуулга			collection	pending
+1747	Macao Public Library / Biblioteca Pública de Macau	Coleção de Macau / Macao Collection			collection	pending
+1751	FamilySearch	Micronesia, Northern Mariana Islands records			custody	pending
+1755	Université des Antilles (service commun de documentation)	Ressources numériques patrimoniales de l'Université des Antilles (thèses, revues universitaires antillaises)	Manioc digital library, Bibliothèque numérique Manioc, Université des Antilles, Caribbean, Amazon and Guiana Plateau; Martinique/Guadeloupe/Guyane coverage	https://manioc.martinique.univ-antilles.fr/omeka-s/files/original/12111/paja-visi.pdf	check release	subset
+1759	Centre national de la recherche scientifique (CNRS) — HAL	HAL — publications scientifiques sur la Martinique			collection	pending
+1763	Agence Mauritanienne d'Information	Archives de presse de l'AMI	AMI website archives (general country data and undetermined archive content), Agence Mauritanienne d'Information, Mauritania	https://ami.mr/fr/presentation-de-lami	check release	subset
+1764	Ministère de l'Éducation nationale	Archives pédagogiques et manuels scolaires			collection	pending
+1777	Cable and Wireless / Montserrat telecommunications archive (holder elsewhere)	Montserrat historical telecommunications and directory records			custody	pending
+1784	Malta Environment and Planning Authority (PA)	Planning and heritage mapping records	Planning Authority MapServer for development boundaries, planning and base data, scheduling and enforcement notices, Malta	https://www.pa.org.mt/en/access-to-information	check release	subset
+1790	Blue Penny Museum	Mauritius Post and philatelic collection (incl. Post Office Mauritius issues)			digital access	pending
+1800	Maldives Meteorological Service	Historical weather observations and cyclone records, Maldives			digital access	pending
+1806	Malawi National Library Service	Malawi National Bibliography / legal deposit publications			digital access	pending
+1811	Department of Museums and Monuments, Malawi	Cultural and archaeological records			collection	pending
+1831	Malaysian National Film Development Corporation (FINAS)	FINAS Filem Negara Malaysia / Arkib Filem			digital access	pending
+1832	Arquivo Histórico de Moçambique	Arquivo Histórico de Moçambique – fundos documentais	Arquivos Permanentes of the Arquivo Histórico de Moçambique, Mozambique	https://ahm.uem.mz/?Itemid=159&id=12&option=com_content&view=category	check release	subset
+1854	Bibliothèque universitaire de l'Université de la Nouvelle-Calédonie	Fonds documentaire océanien et calédonien	Fonds spécialisés of the Bibliothèque Universitaire de l'Université de la Nouvelle-Calédonie, New Caledonia, including gift-based Pacific and New Caledonia-related heritage holdings	https://bu.unc.nc/fonds-specialises	check release	subset
+1856	Office des postes et télécommunications de la Nouvelle-Calédonie	Archives philatéliques et collections postales de la Nouvelle-Calédonie			collection	pending
+1862	Bibliothèque Nationale du Niger	Fonds patrimonial de la Bibliothèque Nationale du Niger			digital access	pending
+1866	Centre National de Ressources Documentaires (CNRD), Niamey	Fonds documentaire du CNRD			collection	pending
+1867	Radio Niger / Office de Radiodiffusion-Télévision du Niger (ORTN)	Archives audiovisuelles de la radiodiffusion nationale			collection	pending
+1871	National Archives of Australia	Norfolk Island Administration Records (Series A-series, NAA)			collection	pending
+1876	Wikimedia Commons	Norfolk Island Photographs and Maps			custody	pending
+1887	Instituto Nicaragüense de Cultura	Fondo Documental del Instituto Nicaragüense de Cultura			collection	pending
+1894	Archivo General de la Nación de Nicaragua	Colección fotográfica y documental del Archivo General de la Nación	Fototeca, a photographic collection within the Archivo General de la Nación of Nicaragua (Instituto Nicaragüense de Cultura), Managua, Nicaragua; coverage is 20th-century photographic material of varied provenance, notably Somoza family archives.	https://www.inc.gob.ni/wp-content/uploads/2019/09/Boletin-del-Archivo-General-de-la-Nacion-2019.pdf	check release	subset
+1896	Nationaal Archief	Archief van de Vreemdelingenpolitie en aanverwante diensten			collection	pending
+1897	Internationaal Instituut voor Sociale Geschiedenis (IISG)	Archief Sociaal-Economische Raad (SER)			custody	pending
+1898	Internationaal Instituut voor Sociale Geschiedenis (IISG)	Collectie Nederlandstalige anarchistische en socialistische pamfletten			collection	pending
+1913	मदन पुरस्कार गुठली (Madan Puraskar Pustakalaya)	मदन पुरस्कार गुठली पुस्तकालय संग्रह	Madan Puraskar Pustakalaya Library Collection, including monographs, periodicals, ephemera, photographs, audio-visuals and manuscripts, held by Madan Puraskar Pustakalaya in Lalitpur, Nepal; digitized portions exist but are not fully online.	https://madanpuraskar.org/collection-development-2	check release	exact
+1922	Nauru Department of Lands and Survey	Nauru land tenure and cadastral records			collection	pending
+1923	Nauru Phosphate Corporation / Nauru Rehabilitation Corporation records	Phosphate mining and land rehabilitation records			digital access	pending
+1926	University of the South Pacific (USP) Library	Nauru Pacific Collection			collection	pending
+1932	National Library of New Zealand	Niue Collection (Alexander Turnbull Library and general collections)	Niue-related items in Tiaki from the Alexander Turnbull Library, National Library of New Zealand, Wellington; online availability varies	https://digitalpasifik.org/islands/niue	check release	subset
+1934	United Nations Archives	UN Trusteeship and decolonisation records concerning Niue			custody	pending
+1936	Smithsonian Institution	Niue material culture records in National Museum of Natural History collections			custody	pending
+1952	National Geographic and international documentary archives	Oman documentary film and photography collections			collection	pending
+1953	British Library — India Office Records	Persian Gulf and Oman political residency records	Records of the British Residency and Agencies in the Persian Gulf (IOR/R/15), British Library India Office Records and Private Papers, including Muscat Political Agency records, 1828–1951	https://searcharchives.bl.uk/?q=033-000227426&sort=hierarchy	check release	subset
+1968	Smithsonian Institution	Smithsonian Open Access: Polynesia collections			collection	pending
+1976	Institute of Papua New Guinea Studies	Papua New Guinea Music and Oral Tradition Recordings	The Music Archive (Music Department) of the Institute of Papua New Guinea Studies (IPNGS), Boroko, Port Moresby, Papua New Guinea, holding recordings of Papua New Guinea music and related oral traditions	https://doi.org/10.1080/10588167.2019.1668129	check release	subset
+1979	Roman Catholic Archdiocese of Port Moresby	Catholic Mission and Parish Archives of Papua New Guinea			collection	pending
+1991	National Archives of Pakistan	National Archives of Pakistan Collection			digital access	pending
+1996	National Library of Pakistan	National Library of Pakistan Collection	National Library of Pakistan digitized rare books, manuscripts, and newspapers in DSpace, Islamabad, Pakistan	https://www.app.com.pk/national/national-library-of-pakistan-facilitates-reading-lovers-through-modern-digitization-in-recent-years/	check release	subset
+2018	National Library of Australia	Pitcairn Islands collections (Trove)			collection	pending
+2044	Arquivo Nacional da Torre do Tombo	Genealogia e Heráldica	Published exhibition catalogue of the same name, edited by Instituto dos Arquivos Nacionais / Torre do Tombo in 2004, covering selected genealogical and heraldic documents relating to Brazil; physical book, not stated to be digitally available at Arquivo Nacional da Torre do Tombo.	https://loja.dglab.gov.pt/genealogia-e-her%C3%A1ldica-fontes-hist-brasil	check release	subset
+2048	Biblioteca de Arte da Fundação Calouste Gulbenkian	Coleção de Fotografia Portuguesa			collection	pending
+2050	Arquivo da Universidade de Coimbra	Arquivo da Universidade de Coimbra – Fundos Digitais			collection	pending
+2053	Belau National Museum	Belau National Museum Library and Archives			collection	pending
+2056	Palau National Library	Palau National Library local collection			collection	pending
+2059	National Library of Australia	Pacific collections: Palau			collection	pending
+2061	Archivo Nacional de Asunción	Fondo Judicial y Protocolos			collection	pending
+2064	Museo del Barro	Colección de arte popular y arte contemporáneo			collection	pending
+2065	Centro de Documentación y Estudios (CDE)	Archivo de derechos humanos y movimientos sociales			collection	pending
+2067	Archivo del Centro de Estudios Paraguayos Antonio Guasch	Fondo de la lengua guaraní			digital access	pending
+2077	Qatar Foundation	Qatar Foundation Digital Repository			collection	pending
+2082	Médiathèque François Mitterrand de Saint-Denis	Fonds local et archives de presse			collection	pending
+2089	Biblioteca Națională a României	Colecții digitale – Patrimoniu tipărit și periodice	Biblioteca Digitală Națională, National Library of Romania, digitized special-collections materials including old Romanian periodicals, incunabula, old Romanian books, and historical archive resources, Romania	https://bibnat.ro/biblioteca-digitala/	check release	subset
+2096	Arhivele Naționale – Direcția Județeană Timiș	Colecții documentare digitalizate Timiș	Online archival inventories (PDF finding aids) for holdings of the Timiș County Directorate of the National Archives of Romania (DJAN Timiș), Timișoara, Romania; not a digital-document collection.	https://arhivelenationale.ro/site/directii-judetene/timis	check release	subset
+2102	Narodni muzej Srbije	Digitalna zbirka Narodnog muzeja Srbije			collection	pending
+2117	Institute of National Museums of Rwanda	Ethnographic collection, Ethnographic Museum Huye			digital access	pending
+2120	Institut de Recherche Scientifique et Technologique (IRST), Butare	Genocide and ethnography research collections			collection	pending
+2124	دارة الملك عبدالعزيز	الموسوعة السعودية للوثائق			collection	pending
+2126	مكتبة الملك فهد الوطنية	المجموعة الوطنية الرقمية			collection	pending
+2127	جامعة الملك سعود	المستودع الرقمي للمكتبات			collection	pending
+2137	Solomon Islands Government Publications	Solomon Islands Government publications			digital access	pending
+2141	National Library of Australia	Pacific collections relating to Solomon Islands			collection	pending
+2148	Seychelles Department of Land and Spatial Planning	Seychelles geospatial and cadastral public datasets			custody	pending
+2155	Sudan National Film Archive / Sudan Film Factory	Sudanese film and audiovisual heritage	Sudan Memory online portal (King's College London-led international project) digitised portions of the National Film Archive of Sudan's collections.	https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86	check release	subset
+2157	British Library	Sudan Archive (Durham) and Sudan-related colonial records			custody	pending
+2161	Riksarkivet	Svenska akademiens ordbok (SAOB) – digitaliserad			custody	pending
+2187	Arhiv Republike Slovenije	Slovenska digitalna zbirka - SLOVENIKA			collection	pending
+2193	Zveza zgodovinskih društev Slovenije / digitalni portal	Digitalna knjižnica Zgodovinskega časopisa	Digital full-text collection of the journal Zgodovinski časopis on dLib.si, published by Zveza zgodovinskih društev Slovenije, with coverage 1947–2025 (volume 79, issue 3/4), Slovenia	https://dlib.si/details/URN:NBN:SI:spr-6UNU4XG2	check release	exact
+2197	Arkivverket (National Archives of Norway)	Svalbard-arkivet / Sysselmesteren på Svalbard arkiv			collection	pending
+2198	Nasjonalbiblioteket (National Library of Norway)	Nettbiblioteket – Svalbard-related digitised publications			collection	pending
+2201	Norsk Polarinstitutt	Jan Mayen – kart og historiske dokumenter	Norsk Polarinstitutt map archive (NPDC), Jan Mayen historical maps 1882–1883	https://data.npolar.no/map/archive/12adfb45-be75-5b6b-a9d5-062deff78379	check release	subset
+2213	Matica slovenská	Digitálna knižnica Matici slovenskej			digital access	pending
+2219	Sierra Leone Broadcasting Corporation	Sierra Leone Broadcasting Corporation archives			custody	pending
+2229	Archivio Fotografico della Repubblica di San Marino	Patrimonio fotografico sammarinese			collection	pending
+2231	Europeana	San Marino items via Europeana			collection	pending
+2234	Bibliothèque Nationale du Sénégal	Collection patrimoniale et dépôt légal			collection	pending
+2237	Direction des Archives du Sénégal – Section audiovisuelle	Archives de la Radiodiffusion Télévision Sénégalaise (RTS)			custody	pending
+2252	Universiteitsbibliotheek Anton de Kom Universiteit van Suriname	Surinamica collectie			digital access	pending
+2256	Library of Congress	Suriname country collection			collection	pending
+2260	University of Juba	University of Juba Library special collections			collection	pending
+2261	Rumbek University of Science and Technology	Rumbek University library holdings			collection	pending
+2266	Institute of African Studies, University of Khartoum	Sudan and South Sudan research papers			collection	pending
+2267	Museo delle Culture (MUDEC), Milan	South Sudan ethnographic collections			collection	pending
+2269	Biblioteca Nacional de São Tomé e Príncipe	Coleção de São Tomé e Príncipe (impressos e periódicos nacionais)			collection	pending
+2277	Archivo General de la Nación de El Salvador	Fondo documental del Estado salvadoreño			collection	pending
+2280	Consejo Nacional para la Cultura y el Arte (CONCULTURA) / Ministerio de Cultura	Publicaciones y acervos culturales	Catálogo de Libros y Revistas de la Dirección de Publicaciones e Impresos (DPI), El Salvador; catalogue records titles of DPI publications, not a full-text digital publication collection.	https://www.cultura.gob.sv/conoce-el-catalogo-de-libros-y-revistas-de-la-dpi%EF%BB%BF/	confirm attribution	proposed correction
+2285	Instituto de Historia de El Salvador / Universidad de El Salvador	Publicaciones históricas y memorias			custody	pending
+2288	University of the Netherlands Antilles / University of Sint Maarten	Theses and research papers on Sint Maarten society			collection	pending
+2291	Nationaal Archief (Netherlands)	Archieven van de Nederlandse Antillen en Suriname			custody	pending
+2294	Caribbean Digital Library / Digital Library of the Caribbean (dLOC)	Sint Maarten and Dutch Caribbean materials			collection	pending
+2299	جامعة حلب	مكتبة جامعة حلب الرقمية			collection	pending
+2312	Swaziland Oral History Project / University of Eswatini	Swaziland Oral History Project recordings	Swaziland Oral History Project recordings (A2760), Historical Papers Research Archive, University of the Witwatersrand, Johannesburg, South Africa	https://emandulo.cs.uct.ac.za/collection/SWOHP/Institutional/WITS_titleContents_pages_A2760_inventory.pdf	confirm attribution	proposed correction
+2314	Turks and Caicos Islands National Archives	National Archives holdings			custody	pending
+2321	Digital Library of the Caribbean (dLOC)	Turks and Caicos Islands component collections			collection	pending
+2334	Archives départementales de La Réunion	Fonds administratifs et maritimes relatifs aux îles australes françaises	Cartes et plans isolés d'origine privée, sous-série 2 Fi of the Archives départementales de La Réunion; 25 engraved maps from the 17th–19th centuries extracted from French, German, English and Dutch works or atlases, with the Kerguelen group at 2 Fi 33; coverage limited to those maps only, not the broader French Southern Territories.	https://www.departement974.fr/sites/default/files/003-_ressources_cartographiques.pdf	check release	subset
+2335	Bibliothèque nationale de France (BnF), Gallica	Cartes, récits de voyages et photographies des Terres australes françaises			collection	pending
+2337	Service historique de la Défense (SHD), Vincennes	Dossiers et journaux de bord des campagnes navales aux îles australes			digital access	pending
+2338	Ifremer, centre de documentation de Brest	Rapports de campagnes halieutiques et océanographiques dans les eaux subantarctiques			collection	pending
+2340	Archives nationales du Togo	Fonds des Archives nationales du Togo			custody	pending
+2342	Université de Lomé, Bibliothèque centrale	Dépôt institutionnel / thèses de l'Université de Lomé	DBA-UL online catalogue (OPAC) of documentary holdings including theses, Université de Lomé, Togo	https://d-ist.univ-lome.tg:8082/opac_css	confirm attribution	proposed correction
+2343	Direction des Archives et de la Documentation, Ministère de l'Enseignement Supérieur	Publications officielles et rapports ministériels du Togo			collection	pending
+2345	Réserve de Faune de Togodo / Agence Nationale de Gestion de l'Environnement	Inventaires de la biodiversité et rapports environnementaux togolais			collection	pending
+2353	สำนักหอสมุด มหาวิทยาลัยเชียงใหม่ (Chiang Mai University Library)	คลังเอกสารล้านนาและหนังสือพิมพ์ท้องถิ่น (Lanna documents and local newspapers)			collection	pending
+2357	สถาบัน信息资源中心 (Thai Information/Data repositories)	ฐานข้อมูลเอกสารและงานวิจัยท้องถิ่น (Local document and research databases)			collection	pending
+2362	Auckland Libraries, Heritage Collections	Tokelau and Tokelauan community collections (Auckland Tokelau community archives)			collection	pending
+2366	University of Auckland Library, Special Collections	Pacific and Tokelau research collections	Judith Huntsman papers (MSS-Archives-2012/13), Special Collections, He Māra Mahara, University of Auckland; Tokelau ethnographic research papers, field notes, transcriptions, maps and genealogies	https://archives.library.auckland.ac.nz/resources/judith_huntsman_papers	check release	subset
+2372	Timor-Leste National Commission for UNESCO	Memória do Mundo Timor-Leste			digital access	pending
+2380	Türkmenistanyň Döwlet mejlisiniň Milli golýazmalar instituty	Türkmen golýazmalary			digital access	pending
+2383	Archives Nationales de Tunisie	Fonds des documents historiques numérisés	Digitized archival holdings of the Archives Nationales de Tunisie in Tunisia: series A, E and RN, plus historical-series microfilm digitization	https://www.archives.nat.tn/fr/la-numerisation-des-documents-darchives/	check release	subset
+2387	Office National des Musées	Collections des musées nationaux numérisées			collection	pending
+2389	Université de Tunis - Bibliothèque	Thèses et mémoires numérisés			collection	pending
+2392	Tonga National Archives (Niuʻafekai)	Tonga National Archives holdings			custody	pending
+2396	National Library of Australia	Tonga and Pacific Islands published and archival collection			collection	pending
+2399	Internet Archive	Tonga-related items in Internet Archive			collection	pending
+2413	Trinidad and Tobago Olympic Committee / sport federations archives	National sporting records and memorabilia (if publicly catalogued)			collection	pending
+2416	National Library and Information System Authority (NALIS)	Caribbean/West Indian Reference Collection			digital access	pending
+2417	Archives and Records Management / heritage units of local universities and museums	Publicly catalogued oral history and community collections	The Oral and Pictorial Records Programme (OPReP) oral history collection, West Indiana and Special Collections Division, The Alma Jordan Library, The University of the West Indies, St. Augustine Campus, Trinidad and Tobago; includes OP-series recordings and transcripts.	https://uwispace.sta.uwi.edu/collections/1a5b0cb2-785a-4374-aaee-8d5642bb9a56	check release	subset
+2421	University of the South Pacific, Tuvalu Campus	Tuvalu research and theses collection			collection	pending
+2423	Tuvalu Department of Lands and Survey	Tuvalu cadastral and land survey records	Gilbert and Ellice Islands Colony Collection (EAP005/1), Tuvalu National Archives, Funafuti, Tuvalu; lands records for Funafuti and Nanumea only, not a Tuvalu-wide cadastral/survey register.	https://eap.bl.uk/collection/EAP005-1	confirm attribution	proposed correction
+2425	University of California, San Diego (Pacific Collection)	Tuvalu Pacific Islands archival collections			collection	pending
+2426	Tuvalu Red Cross Society	Tuvalu community disaster and humanitarian records			collection	pending
+2442	Tanzania Commission for Science and Technology / COSTECH	Tanzania Research Repository (TaCRI/TaRR)			collection	pending
+2445	Tanzania Library Services Board / National Central Library	Legal Deposit and National Collection			digital access	pending
+2447	Національний архів України (aggregator)	Державна архівна служба України — е-архів / ЦДАКА	е-ресурс ЦДІАК (Archium), digital catalogue of fonds, inventories and digitized materials held by the Central State Historical Archive of Ukraine in Kyiv	https://archium.cdiak.archives.gov.ua/	confirm attribution	proposed correction
+2456	Makerere University Library	Makerere University Library Digital Collections			collection	pending
+2482	Radio y Televisión Nacional (Canal 5)	Archivo audiovisual de emisiones			digital access	pending
+2485	Oʻzbekiston Respublikasi Markaziy davlat arxivi	Oʻzbekiston Respublikasi Markaziy davlat arxivi fondlari			collection	pending
+2487	Oʻzbekiston Milliy teleradiokompaniyasi	Oʻzbekiston teleradiokompaniyasi arxivi			custody	pending
+2489	Oʻzbekiston Fanlar akademiyasi	Oʻzbekiston Fanlar akademiyasi arxivi			digital access	pending
+2499	Archivio Apostolico Vaticano	Liber Pontificalis and related Vatican archival series			digital access	pending
+2501	National Archives of Saint Vincent and the Grenadines	Public Records and Historical Manuscripts Collection			digital access	pending
+2502	Saint Vincent and the Grenadines National Trust	Heritage Sites and Historic Buildings Records			collection	pending
+2505	Kingstown Public Library	West Indian and Vincentian Local History Collection			digital access	pending
+2506	Saint Vincent and the Grenadines Botanic Gardens	Botanic Gardens Institutional Records			collection	pending
+2516	Universidad Simón Bolívar	Repositorio Institucional USB			digital access	pending
+2520	Virgin Islands Studies Institute, University of the Virgin Islands	Virgin Islands Research and Documentary Collection			collection	pending
+2524	British Museum	Collection catalogues and object records for the Virgin Islands			digital access	pending
+2525	Royal Geographical Society (with IBG)	Virgin Islands Maps and Surveys			collection	pending
+2526	University of the West Indies Library	Caribbean and West Indies Collection			custody	pending
+2529	University of the Virgin Islands Libraries	Virgin Islands Newspaper and Periodical Collection	UVI contributions to Digital Library of the Caribbean (dLOC), newspapers and mixed materials on Virgin Islands history and culture; U.S. Virgin Islands and Caribbean	https://www.dloc.com/collections/iuvi	check release	subset
+2537	Trung tâm Lưu trữ quốc gia I	Phông Lưu trữ về Chính quyền Trung ương thời kỳ thuộc địa và trước 1945	French-language colonial-era archival fonds and collections of central colonial government bodies and related agencies at National Archives Center I, Hanoi; searchable dossier catalogue; Indochina and Vietnam, 1858–1954	https://vietphap.luutru.gov.vn/tructuyen/ttlt.aspx?idCQ=1	check release	subset
+2542	Bảo tàng Dân tộc học Việt Nam	Bộ sưu tập hiện vật và tư liệu dân tộc học			collection	pending
+2550	University of the South Pacific Emalus Campus Library	Emalus Campus Pacific Collection			collection	pending
+2552	Australian National University Archives	Pacific Islands collection			collection	pending
+2554	Internet Archive	Vanuatu-related items			custody	pending
+2556	Service Territorial de l'Archéologie et du Patrimoine des îles Wallis et Futuna	Inventaire du patrimoine culturel de Wallis-et-Futuna			digital access	pending
+2560	Bibliothèque nationale de France, Gallica	Wallis-et-Futuna – documents numérisés			collection	pending
+2562	Bibliothèque nationale de France, Catalogue général	Périodiques et publications des îles Wallis-et-Futuna			custody	pending
+2563	Smithsonian Institution, National Anthropological Archives	Wallis and Futuna ethnographic and photographic materials			custody	pending
+2564	National University of Samoa Library	Samoa Pacific Research Archives			collection	pending
+2571	Australian National Library	Pacific Manuscripts Bureau, Samoa-related microfilms			digital access	pending
+2577	المكتبة الوطنية اليمنية (Yemen National Library)	المطبوعات اليمنية النادرة والدوريات (Rare Yemeni imprints and periodicals)			custody	pending
+2579	إذاعة عدن (Aden Radio / Yemen Radio archive)	أرشيف التسجيلات الإذاعية اليمنية (Yemeni radio broadcast recordings archive)			digital access	pending
+2580	منظمة اليونسكو (UNESCO)	Yemen Documentary Heritage / manuscripts emergency documentation (UNESCO-supported)			collection	pending
+2590	University of the Witwatersrand Wits Digitisation Centre	Wits Digi Archives			collection	pending
+2605	National Archives of Zimbabwe	National Archives of Zimbabwe holdings (publicly catalogued series)			collection	pending
+2608	Zimbabwe National Archives - Bulawayo	Bulawayo archival collections			digital access	pending
+2609	National Gallery of Zimbabwe	National Gallery of Zimbabwe collection records			collection	pending
+2611	National Archives of Zimbabwe	Zimbabwe Government gazettes and official publications (public series)			custody	pending
+2613	University of Zimbabwe - Department of History	Zimbabwean history oral and documentary collections (public catalogue)			custody	pending
+2619	Archivo General de la Nación (México)	Mapoteca Manuel Orozco y Berra			digital access	pending
+2622	Arquivo Nacional (Brasil)	Mapas e Plantas			collection	pending
+2646	Yukon Archives	Yukon Native Language Centre recordings and Yukon First Nations language materials			collection	pending
+2652	Canadian Cartographic Association-associated map collections	Canadian historical map and geospatial data collections held by provincial and university archives			custody	pending
+2667	Rádio de Cabo Verde	Arquivo sonoro da radiodifusão pública			digital access	pending
+2671	Câmara Municipal da Praia	Arquivo municipal e atas camarárias			custody	pending
+2676	Universitäts- und Landesbibliothek Sachsen-Anhalt	Digitale Sammlungen – Amtsblatt der preußischen Provinz Sachsen und Anhaltinische Gesetzsammlung			collection	pending
+2680	Universitätsbibliothek Frankfurt am Main	Digitale Sammlungen – Freie Deutsche Presse und Universitätszeitschriften			collection	pending
+2686	المجلس الأعلى للجامعات	المستودعات الرقمية الجامعية المفتوحة			collection	pending
+2687	دار الكتب والوثائق القومية	مجموعة الدوريات المصرية			digital access	pending
+2688	الهيئة العامة لدار الكتب والوثائق القومية	الوثائق العثمانية والمصرية	Ottoman-era archival collections covering Egyptian history, held by the National Archives component of the General Authority for the National Library and Archives, Egypt	https://archive.aawsat.com/details.asp?article=554247&issueno=11381&section=67	check release	subset
+2694	Service des archives et de la documentation	Archives de l'Assemblée nationale			collection	pending
+2714	Grenada National Documentation Centre	National documentation and research collection			custody	pending
+2723	Badan Informasi Geospasial	Katalog Peta dan Data Geospasial BIG			collection	pending
+2727	Andhra Pradesh State Archives	Andhra Pradesh State Archives holdings	EAP038/3 Andhra Pradesh State Archives Collection, Telugu printed publications from Andhra Pradesh, digitised by the Endangered Archives Programme and sourced from five libraries in Andhra Pradesh including the Andhra Pradesh State Archives, Hyderabad.	https://eap.bl.uk/collection/EAP038-3	check release	subset
+2736	جامعة آل البيت	المستودع الرقمي / رسائل وأبحاث الجامعة			collection	pending
+2737	مؤسسة الإذاعة والتلفزيون الأردنية	أرشيف الإذاعة والتلفزيون الأردني (برامج وتقارير إخبارية)	Jordan Television Archive (أرشيف التلفزيون الأردني) operated by Jordan Radio and Television Corporation (مؤسسة الإذاعة والتلفزيون الأردنية) on YouTube, Jordan; entertainment, cultural, religious programs, quizzes and heritage songs	https://www.youtube.com/channel/UCaVOXAklWFLpHxF3nrPN-Qw	check release	subset
+2738	دائرة الأراضي والمساحة	الخرائط والمسوحات الوطنية وخرائط المدن			collection	pending
+2740	المركز الجغرافي الملكي الأردني	الخرائط الطبوغرافية والجوية الوطنية			digital access	pending
+2742	دائرة المكتبة الوطنية الأردنية - قسم الإيداع	الإيداع القانوني للدوريات والمطبوعات الأردنية			collection	pending
+2757	المندوبية السامية للتخطيط (Haut-Commissariat au Plan)	الأطلس الإحصائي الجهوي / Atlas statistique régional			collection	pending
+2765	الوكالة الوطنية للمياه والغابات (ANEF) / الوزارة الوصية	الخرائط والتقارير البيئية والغابوية			collection	pending
+2767	NMI Archives at the Northern Mariana Islands Council for the Humanities	CNMI Government Records Collection			collection	pending
+2768	University of Guam Robert F. Kennedy Memorial Library	Micronesian Collection			collection	pending
+2770	Northern Marianas College	NMC Learning Resources Center collections			collection	pending
+2778	Archivo General del Estado de Oaxaca (AGEO)	Catálogo del Archivo General del Estado de Oaxaca			digital access	pending
+2779	Centro de Investigaciones y Estudios Superiores en Antropología Social (CIESAS)	Catálogo de Publicaciones y Colecciones Digitales CIESAS	Catálogo de Publicaciones editorial catalogue, CIESAS, Mexico	https://www.librosciesas.com/wp-content/uploads/2021/08/CatalogoPublicacionesCIESAS_16-ago.pdf	check release	subset
+2782	Canal Once (Instituto Politécnico Nacional)	Catálogo y Archivo Digital de Canal Once			digital access	pending
+2784	National Judicial Council	LawPavilion Electronic Law Report (LPELR) / Nigeria Law Reports			custody	pending
+2788	Nigerian Communications Commission	NCC Public Library and Regulatory Reports	NCC Documents portal, Nigerian Communications Commission, Nigeria	https://ncc.gov.ng/documents	check release	subset
+2790	National Space Research and Development Agency (NASRDA)	NASRDA Cartographic and Remote Sensing Records			digital access	pending
+2791	Federal Radio Corporation of Nigeria (FRCN)	FRCN Radio Nigeria Sound Archives			digital access	pending
+2796	Sistema Estatal de Radio y Televisión (SERTV)	Archivo audiovisual de SERTV			digital access	pending
+2801	Archivo General de la Nación (Colombia) – Sección Panamá	Documentos históricos del istmo de Panamá			collection	pending
+2802	Türkmenistanyň Döwlet habarlar gullugy (TDH)	Türkmenistan buýsançly ýurt — official state news and legal publication archive			collection	pending
+2805	Türkmenistanyň Bilim ministrligi	Open university and education catalogue collections			custody	pending
+2809	Türkmenistanyň Döwlet teleradio ýaýlym komiteti	Public broadcaster programme and broadcast archive			collection	pending
+2823	Archives départementales de La Réunion	Fonds Mayotte et dépendances			collection	pending
+2825	Maoré FM	Archives sonores de la radio locale			collection	pending
+2829	Université de Mayotte	Collections numériques et mémoires étudiants	DUMAS Mayotte student dissertations collection, hosted on HAL, administered by Université de Mayotte; Mayotte	https://www.univ-mayotte.fr/fr/recherche.html	check release	exact

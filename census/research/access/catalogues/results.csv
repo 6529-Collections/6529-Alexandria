@@ -1,0 +1,9 @@
+id,status,scope,items,unit,bytes,hash_count,algorithm,url,notes
+48,unconfirmed,Finna search API,,,,,,https://api.finna.fi/v1/search?limit=100,HTTP 403 challenge from the survey host. No response data measured.
+56,restricted,Crossref Cited-by citation retrieval,,,,,,https://www.crossref.org/documentation/cited-by/retrieve-citations,Crossref documents authenticated citation queries with prefix restrictions. No credentials used.
+770,unconfirmed,BSU repository OAI-PMH,,,,,,https://elib.bsu.by/oai/request?verb=Identify,Connection timed out during the survey.
+1058,live,Kuvateoksia Dublin Core metadata set,52,metadata records,86539,,,https://digi.kansalliskirjasto.fi/interfaces/OAI-PMH?verb=ListRecords&metadataPrefix=oai_dc&set=col-1181:col-1284,Decoded OAI-PMH XML response including envelope. No resumption token. Excludes images.
+1325,live,REAL first 20 matching PDF links in OAI-PMH ListRecords response,20,PDF files,6622500,,,https://real.mtak.hu/cgi/oai2?verb=ListRecords&metadataPrefix=oai_dc,HTTP HEAD Content-Length only. First response has a resumption token.
+2246,live,Mogadishu University community on SORER,102,files,274778331,102,MD5,https://sorer.somaliren.org.so/api/records/?communities=mu-research-unit&size=100,Two API pages covering all 102 returned records. OAI-PMH set user-mu-research-unit also reported 102 records. Excludes material outside this community.
+2598,live,University of Zambia DSpace first ten search results ORIGINAL bundles,10,bitstreams,35343447,10,MD5,https://dspace.unza.zm/server/api/discover/search/objects?size=10,DSpace bitstream metadata. Excludes derivatives and licences. Separate OAI-PMH ListIdentifiers for oai_dc reported 8816 headers. No extrapolation.
+2762,unconfirmed,SIJIL OAI-PMH endpoint from ROAR registration 8558,,,,,,https://roar.eprints.org/8558/,Registered ao.um5s.ac.ma host did not connect during survey. Current endpoint remains unresolved.
