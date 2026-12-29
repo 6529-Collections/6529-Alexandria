@@ -1,0 +1,9 @@
+id,items,unit,bytes,md5,sha1,url,scope
+115,1,CSV,1263913477,,,https://www.data.gouv.fr/api/1/datasets/5b448216a3a729752eb11d6f/,Ministry of Culture catalogue export. Excludes images.
+138,12,table links,,,,https://jorinfo.dos.gov.jo/Databank/pxweb/en/PopulationStatistics/PopulationStatistics__Education,Jordan Department of Statistics education directory. Includes subjects beyond school enrollment.
+401,1,TAR,372613120,151460be345bf755dceec798995d6569,13143ada3047aaae680a294b18249f16c1a988f9,https://archive.org/metadata/bigideasmathcour0000lars/files,Restricted bigideasmathcour0000lars_orig_jp2.tar. Public metadata only.
+532,1,PDF,8525517,0edbb8d5cb02db9b02cbd922f2083342,f95877e81906b46a7ac958f81ad05ba988990917,https://archive.org/metadata/throughfirstant00cookgoog/files,No private flag for throughfirstant00cookgoog.pdf. Public metadata only.
+1031,1,TAR,897259520,d22abdf4980fae50848e4136f542555c,0324c7f6fc8e298427decbff6f2862a3f7424967,https://archive.org/metadata/westernsaharacom0000sipe/files,Restricted westernsaharacom0000sipe_orig_jp2.tar. Public metadata only.
+1579,1,PDF,18705517,a9a1814d2571fabf10f8017e55962452,6e1a0500403235385b779ca24c56cca467c61172,https://archive.org/metadata/blue-book-st-lucia-1938/files,No private flag for BlueBookStLucia1938.pdf. Public metadata only.
+2230,1,PDF,3228586,ddd247f42373224d2d36aaee4d7c27f5,92bfd600fdddbbbd4751711f7ee86adafbd9098a,https://archive.org/metadata/republicsanmari00brucgoog/files,No private flag for republicsanmari00brucgoog.pdf. Public metadata only.
+2258,1,TAR,1369118720,870c866970f0c13fea63bed43c1aefed,d8e282d32e468929f47a093a3e9fd595577474a1,https://archive.org/metadata/surinamefolklore0027hers/files,Restricted surinamefolklore0027hers_orig_jp2.tar. Public metadata only.
