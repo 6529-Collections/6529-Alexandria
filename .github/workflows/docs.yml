@@ -16,3 +16,13 @@ jobs:
         with:
           persist-credentials: false
       - run: python tools/check_docs.py
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.11.19"
+          enable-cache: false
+      - run: python tools/inventory.py
+      - run: uv sync --locked --python 3.12
+      - run: uv run --locked --offline python tools/verify.py
+      - run: uv run --locked --offline python tools/test_record.py
+      - run: uv run --locked --offline python tools/demo.py
+      - run: uv run --locked --offline python tools/census/test_hash_items.py

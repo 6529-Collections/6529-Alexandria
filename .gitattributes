@@ -1,1 +1,4 @@
 * text=auto eol=lf
+evidence/lists/** -text -diff
+evidence/receipts/** -text -diff
+tools/census/LICENSE -text whitespace=-blank-at-eof

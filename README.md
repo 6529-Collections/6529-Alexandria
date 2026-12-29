@@ -1,21 +1,45 @@
-# 6529 Alexandria
+# Alexandria
 
-In 2050, someone shows you a digital scan of a photograph from 1945. Did anyone have that exact file in 2026?
+**A work by [Tito Jankowski](https://6529.io/tito) · [The Memes, Card #593](https://6529.io/the-memes/593) · 28 December 2026**
 
-[Alexandria](https://6529.io/the-memes/593), Meme Card #593 by [Tito](https://6529.io/tito), asks people to fingerprint the human record, one collection at a time. A fingerprint is a short string of letters and numbers that a program computes from the bytes of a file. Alexandria uses SHA-256.
+Tito Jankowski asks a question about the past. If someone shows you a digital file in 2050, how can you tell whether those exact bytes existed in 2026?
 
-## Check a published list
+Tito’s answer is to publish a dated list of fingerprints while the files are still available. Anyone with a copy can compute its SHA-256 fingerprint and search the list. A match ties the bytes to the date of the record. A photograph can predate its scan by a century. The record tells you when the scan already existed.
 
-Tito published a [list of 1,104 fingerprints](https://ardrive.net/B48326QQj2zTLFfsCmG5jhTRIiiMHM0Wj39RDXbROYo) for the Prelinger Archives’ *Lost Landscapes* films. The [receipt](https://ardrive.net/4bXZYPBqHZn_Vr7IHgM_QckoQlM4yTNE9jH64dZvyxo) gives the SHA-256 of the list itself.
+Tito conceived Alexandria, made the card, developed the census and receipt methods and published the first lists. Read his [proposal](https://alexandria-check.netlify.app/proposal/) and [working record](collections/README.md).
 
-1. Save the list without changing its line endings. Compute its SHA-256 and compare it with the first line of the receipt. The value starts with `b7a7a731` and ends with `6c64c575`. Compare all 64 characters.
-2. Compute the SHA-256 of your copy of a film file. Look for the result in the first column. The second column holds the SHA-1 identifier the Internet Archive uses.
-3. Check the date separately. [Tito’s walkthrough](https://lost-landscapes-test.netlify.app/) shows the evidence for the date of this list.
+## Try Tito’s example
 
-A match on a list with a verified date gives evidence that those bytes existed by that date. A scan made in 2026 can show a photograph from 1945. The list cannot tell you who took the photograph or whether the scene was real. A new scan of the same photograph can produce a different fingerprint.
+Tito chose a frame from *Lost Landscapes of Detroit*. With [uv](https://docs.astral.sh/uv/) installed, run this from the repository root.
 
-## Follow the work
+```sh
+uv run --locked python tools/verify.py --example
+```
 
-The [card](https://6529.io/the-memes/593) calls for a first edition covering Internet Archive video files and version 1 of the technical specification. The *Lost Landscapes* test covers a subset of those files. [Tito’s progress report](https://alexandria-progress.netlify.app/) lists other collections and the work remaining on each.
+The command retrieves [one thumbnail](https://archive.org/download/LostLandscapesOfDetroit2010/LostLandscapesOfDetroit2010.thumbs/LostLandscapesofDetroit2010_001740.jpg) from the Internet Archive and checks the records here. Look for `Match: lost-landscapes`. The fingerprint begins with `009dfb59`. The earliest Bitcoin header in the two receipts for that list dates to 21 December 2026.
 
-Read the [proposal](https://alexandria-check.netlify.app/proposal/) for the history of the work. See [Contributing](CONTRIBUTING.md) to propose a collection or report a discrepancy. The [Apache License 2.0](LICENSE) covers contributions to this repository. Each archive sets its own terms for the files it holds.
+To check the records without requesting the image, omit `--example`. The first run installs the locked dependencies. [Repeat the checks](docs/verification.md) to verify the public copies, compare Bitcoin headers or look up a file on your own computer.
+
+## Published lists
+
+| Tito’s collection | Rows | Earliest Bitcoin block in the receipt | UTC date |
+| --- | ---: | ---: | --- |
+| [Project Gutenberg](https://ardrive.net/lRjS5W2E-yG89qFoDJn5N_-1K5dOPkqK83kVqlf8GSo) | 78,240 | 980110 | 14 Dec 2026 |
+| [Lost Landscapes](evidence/lists/lost-landscapes.tsv) | 1,104 | 981022 | 21 Dec 2026 |
+| [Coronet Films](evidence/lists/coronet.tsv) | 5,954 | 981662 | 26 Dec 2026 |
+| [Commercials](evidence/lists/commercials.tsv) | 4,021 | 981664 | 26 Dec 2026 |
+
+A row represents a distinct file fingerprint within a list. One film can have many files. The [evidence index](evidence/index.json) gives the original locations, digests, twelve receipts and nine Bitcoin headers. Seven receipts cover earlier catalogue records that use identifiers supplied by the Internet Archive.
+
+## Continue the work
+
+| Task | Start here |
+| --- | --- |
+| Run the census and reproduce the film list format | [Tito’s census and the list builder](tools/census/README.md) |
+| Implement a second reader | [Technical specification, draft v1](SPECIFICATION.md) |
+| Follow the first card’s commitments and spending | [Edition 001](editions/001.md) |
+| Prepare the next annual record | [Publication procedure](docs/publication.md) |
+| Trace the work to its authors and sources | [Credits and history](CREDITS.md) |
+| Report a discrepancy or propose a collection | [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) |
+
+The [Apache License 2.0](LICENSE) covers the new code and documentation. Tito released his [census software](tools/census/LICENSE) into the public domain. The archives and artists retain their rights in the source material. The repository holds fingerprints and supporting records. The films and books remain with their custodians.
