@@ -10,8 +10,6 @@ Tito conceived Alexandria, made the card, developed the census and receipt metho
 
 We expect Alexandria to become an ongoing workstream of the [6529 Network Museum](https://6529.io/museum/network), with Tito leading the artistic and archival work. [Card #593](editions/001.md) starts with Internet Archive video. Tito envisions a [series of Meme Cards](https://6529.io/waves/b38288e6-ca9d-45ce-8323-3dc5e094f04e?serialNo=1783744), each bringing another collection into the record.
 
-The [2017 recovery](historical/2017/README.md) traces 6,426 distinct SHA-1 values in Tito’s film lists to a Bitcoin record from 10 May 2017. You can check the proofs without contacting the original timestamp service.
-
 ## Try Tito’s example
 
 Tito chose a frame from *Lost Landscapes of Detroit*. With [uv](https://docs.astral.sh/uv/) installed, run this from the repository root.
@@ -23,6 +21,14 @@ uv run --locked python tools/verify.py --example
 The command retrieves [one thumbnail](https://archive.org/download/LostLandscapesOfDetroit2010/LostLandscapesOfDetroit2010.thumbs/LostLandscapesofDetroit2010_001740.jpg) from the Internet Archive and checks the records here. Look for `Match: lost-landscapes`. The fingerprint begins with `009dfb59`. The earliest Bitcoin header in the two receipts for that list dates to 21 December 2026.
 
 To check the records without requesting the image, omit `--example`. The first run installs the locked dependencies. [Repeat the checks](docs/verification.md) to verify the public copies, compare Bitcoin headers or look up a file on your own computer.
+
+## Check the same frame in 2017
+
+The [Internet Archive recovery](historical/2017/README.md) traces the Detroit thumbnail and 6,425 other distinct SHA-1 values from Tito’s three film lists to a Bitcoin commitment dated 10 May 2017. You can check all 6,426 proofs offline after installing the dependencies.
+
+```sh
+uv run --locked --offline python historical/2017/bundle.py
+```
 
 ## Published lists
 
