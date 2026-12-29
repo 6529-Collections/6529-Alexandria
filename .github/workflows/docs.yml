@@ -25,6 +25,7 @@ jobs:
       - run: uv sync --locked --python 3.12
       - run: uv run --locked --offline python census/research/verification/check.py
       - run: uv run --locked --offline python census/research/scale/check.py
+      - run: uv run --locked --offline python census/research/inventories/report.py
       - run: python check.py
         working-directory: census/research/scale/gov
       - run: uv run --locked --offline python tools/verify.py

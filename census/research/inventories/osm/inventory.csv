@@ -1,0 +1,2 @@
+id,scope,items,unit,bytes,digest_count,algorithm,url,notes
+385,"OpenStreetMap planet PBF snapshots for 7, 14 and 21 December 2026",3,snapshots,289369073361,3,MD5,https://planet.openstreetmap.org/pbf/,Overlapping versions. See snapshots.csv for the .md5 values and lengths from .torrent metadata. The local SHA-256 covers concatenated binary piece hashes only.
