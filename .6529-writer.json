@@ -1,0 +1,16 @@
+{
+  "writer": "0.10.2",
+  "default_voice": "technical",
+  "voices": {
+    "AGENTS.md": "developer",
+    "CONTRIBUTING.md": "developer",
+    ".github/**": "developer"
+  },
+  "include": [
+    "**/*.md"
+  ],
+  "frozen": {
+    "CLAUDE.md": "This file imports AGENTS.md.",
+    ".claude/skills/": "Writer instructions come from the pinned release."
+  }
+}

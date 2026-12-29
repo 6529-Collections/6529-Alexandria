@@ -1,0 +1,45 @@
+version: 1
+enabled: true
+
+reviewKinds:
+  allowed: [general, followup, security, language]
+  initial: [general, security, language]
+  followup: [followup, language]
+
+language:
+  writer: v0.10.2
+  voice: technical
+  voices:
+    "AGENTS.md": developer
+    "CONTRIBUTING.md": developer
+    ".github/**": developer
+  include: ["**/*.md"]
+  exclude: ["CLAUDE.md", ".claude/skills/**"]
+  uncalibrated: warn
+
+commands:
+  enabled: true
+limits:
+  maxJobsPerDelivery: 4
+admission:
+  publicRepoMode: trusted
+  privateRepoMode: trusted
+  draftPrMode: skip
+  trustedPermission: write
+  trustedUsers: []
+  trustedTeams: []
+  trustedOrganizations: []
+  denyUsers: []
+budget:
+  mode: enforce
+  defaultEstimatedCostUsd: 1
+  caps:
+    repo:
+      dailyUsd: 10
+      monthlyUsd: 200
+    requestor:
+      dailyUsd: 5
+    pr:
+      dailyUsd: 3
+    review_kind:
+      dailyUsd: 5
