@@ -1,27 +1,31 @@
-# From a collected work to the historical record
+# Each Alexandria card cites the work of the previous one
 
-A collector opens a Meme Card years after the original exhibition. The artist’s name and the token still attract attention. A bare transaction hash tells that collector little. The proposed publication unit is an edition with a work of art people want to keep, an onchain account of what it records and evidence anyone can check.
+A collector opens Alexandria II in 2126. Under this proposal the card tells them what Tito Jankowski and the participating archives accomplished with Alexandria I. It leads them to the exact lists, what they cost to produce, what they missed and how to check them. Alexandria III would do the same for II. The proposal leaves [Card #593](../../editions/001.md) intact.
 
-The design below needs contract review and a rehearsal. It changes no existing contract, artwork, token or Museum record. An edition can have several works, and several editions can cite the same collection. Give each relationship a type and a source so that funding an archive, depicting it and verifying it remain distinct acts.
-
-## Choose the artwork with the artist
-
-| Collection or protocol | Proposed role | Decision before using it |
+| Alexandria card | Record it carries | Work it can fund |
 | --- | --- | --- |
-| [The Memes](https://6529.io/the-memes/593) | A card introduces the project, funds a stated scope and leads collectors to subsequent results. | For a future card, agree on the evidence pointer before mint. For #593, add a separate, attributable public statement. Keep its original metadata intact. |
-| [NextGen](https://github.com/6529-Collections/6529-nextgen) | A generative collection can make the structure of an archive visible. | Record the input snapshot, algorithm, seed rule and exact mapping from token to data. Check the available contract fields and licensing with the artist. |
-| [6529 Stream](https://github.com/6529-Collections/6529-stream) | A master work can mark an annual release or a recovered historical record. Stream Editions can place related copies in many hands. | Inspect what freezes at mint and finalization. Put the stable reference in the work before the relevant freeze. Resolve each edition back to the master and the same release. |
-| [6529 Provenance](https://github.com/6529-Collections/6529-provenance) | Attribute a statement to its publisher, relate the work to the collection and follow later corrections. | Confirm subject identifiers, registry authority, record format, release discovery and availability. A separate registry does not automatically give a token a link back to it. |
+| I, The Memes #593 | Titoâ€™s original proposal | The first agreed scope |
+| II | The closing account for I, including the evidence and omissions | A separately agreed second scope |
+| III and each successor | The completed work of the immediately preceding Alexandria card | The next agreed scope |
 
-One artwork can carry a reference to many files. Minting one token per row would impose costs on both readers and artists. Select the artistic occasion on its merits. An archive can contribute and a reader can verify a record without buying a token.
+Count Alexandria cards in the series, regardless of how many other Meme Cards appear between them. Publish results when ready even if another card never mints. An archive can contribute and a reader can verify a record without buying a token.
 
-## Two paths from the token
+## Bilateral anchoring on Bitcoin and Ethereum
 
-**Future works.** Before mint, choose an immutable onchain reference that the token itself exposes, or a reference in its fixed, recoverable metadata. Identify the registry, release ID and format version. A funded project can preassign a stable series ID and append completed releases later. Never invent a digest for a future list. If the work cannot expose that reference, document the discovery dependency and use the existing-token path.
+1. **Bitcoin records the release.** Freeze the package and timestamp its manifest with OpenTimestamps. Verify the completed proof against a Bitcoin block. Anyone with the manifest and receipt can check this step without Ethereum.
+2. **Ethereum publishes the account.** Store the exact manifest, its SHA-256, the funding card and the Bitcoin transaction, block and proof digest. A reader with Ethereum access can recover what the publisher claimed even if the archive disappears.
+3. **Bitcoin records the Ethereum publication.** After finality, timestamp a statement identifying the release, Ethereum chain, registry, block, transaction, log and contents of the call. Return that second Bitcoin reference to Ethereum. Each date covers only the bytes committed by then.
+4. **The next card carries the reference.** Put the preceding release ID and both chain references in the next cardâ€™s metadata before mint. Consider incorporating the locator into the work with the artist. Confirm the minted metadata and preserve its reference independently on Ethereum. Follow the funding card and its own citation to go back another generation.
 
-**Existing works.** For Card #593, propose an authorized Museum or artist statement keyed to Ethereum chain ID 1, [The Memes contract](https://etherscan.io/address/0x33fd426905f149f8376e227d0c9d3340aad17af1) and token ID 593. A proposed registry event indexes the source contract and token ID for a search from public chain history. Specify the event signature, log search range, recognized publishers and how a reader can authenticate each. Preserve a reverse index and discovery instructions with the artwork’s catalogue entry and in multiple independent libraries. An arbitrary third party can assert a relationship. Show the signer and the evidence of their authority.
+The [reference implementation and rehearsal](../../publication/README.md) show the proposed bytes, contract, costs and checks. A transaction from one network cannot establish finality on the other. A lost copy of the files still needs another custodian. No mint, contract deployment or change to the original artwork forms part of the rehearsal.
 
-A registry pointing at an existing card is only half the route. Test whether a stranger can discover that registry from the token and public chain data. If the test needs a directory, an unpublished address or a specific indexer, report that limitation. A companion Stream work can carry the missing information. It cannot change what the older card itself exposes.
+## What a collector can follow
+
+[The Memes contract](https://etherscan.io/address/0x33fd426905f149f8376e227d0c9d3340aad17af1) on Ethereum is the proposed home of the series. The [current core implementation](https://github.com/6529-Collections/6529-thememes/blob/ecd617fdc87f6b1b81391a93d96d25e9893d7434/mainnet/core/sources/contracts/ERC1155CreatorImplementation.sol) includes an administrator function for setting a token URI. A metadata link can change. Keep the original reference in the registry and preserve the registry address independently in the artwork, catalogue and libraries. If the link disappears, report which directory a reader needed to find it again.
+
+For #593 the registry can identify releases funded by the original card. The original card cannot point forward to a newly created registry by itself. For later cards, the registry records both the citation to prior work and the new work each funds. We propose that Tito and the Museum agree on the closing account and publish how to recognize the authorized publisher before mint.
+
+[NextGen](https://github.com/6529-Collections/6529-nextgen) and [Stream Editions](https://github.com/6529-Collections/6529-stream) can interpret the same releases in other artworks. [6529 Provenance](https://github.com/6529-Collections/6529-provenance) can record a curatorial statement. Each would cite the same release ID. None is required for the Alexandria sequence.
 
 ## Minimum onchain record
 
@@ -49,12 +53,12 @@ Each network gets its own status. A later Ethereum record of a 2017 Bitcoin proo
 
 ## The extinction test
 
-Give a reviewer only the chain, contract and token ID. Assume the artist, 6529, GitHub, the original archive, hosted search and the preferred storage gateway are unavailable. Use a clean machine and ordinary public chain access. Keep the verifier and addresses out of the reviewer’s initial materials.
+Give a reviewer only the chain, contract and token ID. Assume the artist, 6529, GitHub, the original archive, hosted search and the preferred storage gateway are unavailable. Use a clean machine and ordinary public chain access. Keep the verifier and addresses out of the reviewerâ€™s initial materials.
 
 1. Discover the series, publisher and release from the token. Explain why the publisher is relevant. Follow a correction and recover the earlier version.
 2. Recover the title, scope, dates and checking instructions. Record which fields remain readable when all remote files are withheld.
 3. Retrieve the package from an independent copy. Reconstruct the inventory, verify each digest and run a second implementation on a test vector.
 4. Check an actual file and its earliest evidence. Repeat with a changed byte, wrong receipt, unavailable mirror and an unrecognized publisher. The reader must identify each failure without making a false claim about the file.
-5. Publish the reviewer’s starting information, external dependencies, cost, time and unresolved steps. Repeat after changing storage providers and at each annual release.
+5. Publish the reviewerâ€™s starting information, external dependencies, cost, time and unresolved steps. Repeat after changing storage providers and at each annual release.
 
 Start with the [Detroit example](../../historical/2017/README.md). Today a reader who already has this repository can check a proof. The unassisted route from the token remains an open engineering and curatorial task.

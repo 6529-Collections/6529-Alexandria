@@ -1,0 +1,17 @@
+{
+  "title": "Rehearsal only. Three Prelinger lists",
+  "artist": "Tito Jankowski",
+  "credit": "Tito Jankowski created Alexandria and published the lists. Synthetic chain evidence for testing.",
+  "custodian": "Internet Archive",
+  "snapshot": "2026-12-29",
+  "scope": "Exact bytes of three published TSV lists",
+  "exclusions": "No underlying media, funding claim or annual coverage claim",
+  "files": 3,
+  "bytes": 1174632,
+  "card": 593,
+  "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+  "correction": "none",
+  "registry": "0x1111111111111111111111111111111111111111",
+  "package": "example only, evidence/lists in Alexandria",
+  "instructions": "SHA-256 of exact manifest bytes identifies this release. Check inventorySHA256 and SHA-256 of each named file. Verify both .ots receipts against Bitcoin."
+}

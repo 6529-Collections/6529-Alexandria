@@ -1,0 +1,5 @@
+[profile.default]
+solc_version = "0.8.37"
+evm_version = "cancun"
+optimizer = true
+fs_permissions = [{ access = "read", path = "./vectors" }]

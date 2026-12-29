@@ -13,6 +13,10 @@ Tito Jankowski’s [first edition](../editions/001.md) starts with the earliest 
 
 Keep the original record accessible. Publish the replacement under a new identifier with its own date and a link to the earlier digest. State which rows changed and why. Additions to an existing proof get their own receipt. Cite the earlier date only for bytes that the earlier proof covers.
 
+## Link the record to the next Alexandria card
+
+The [proposed publication strategy](plan/publication.md) adds a Bitcoin timestamp of the finalized Ethereum publication to the first Bitcoin proof of the manifest. Preserve the exact list and its own receipt as described above. Use the [rehearsal](../publication/README.md) to check the additional evidence. Release the results when ready. The next Alexandria Meme Card would carry a reference to that account and identify its own scope separately.
+
 ## Review and stewardship
 
 Tito leads the artistic and archival work. Tito and the 6529 maintainers review repository contributions through pull requests. A merge records a software or documentation change. An archive’s endorsement, a Museum acquisition and a payment each need their own evidence.
