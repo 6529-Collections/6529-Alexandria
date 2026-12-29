@@ -1,0 +1,199 @@
+{
+  "creator": "Tito Jankowski",
+  "lists": {
+    "lost-landscapes": {
+      "scope": "12 films in the Lost Landscapes series",
+      "profile": "prelinger",
+      "list_url": "https://ardrive.net/B48326QQj2zTLFfsCmG5jhTRIiiMHM0Wj39RDXbROYo",
+      "list_sha256": "b7a7a731321c9b3406e26d24f470353d89371593bea23d9f360dbf276c64c575",
+      "receipts": [
+        {
+          "file": "receipts/lost-landscapes.txt",
+          "sha256": "4d4ee891227b7ddfa4a8037edb609ddad69d34654359558b3f6bebac352adf33",
+          "source": "https://ardrive.net/0nkggBAY9hTwgUka0cEx2NCQGK5YYaph1cCax5KY8QY"
+        },
+        {
+          "file": "receipts/lost-landscapes-early.txt",
+          "sha256": "d39e1244d7522e30e04dce31109e22cccf9c44ccfa7ded63a11d41d577b12e67",
+          "source": "https://ardrive.net/4bXZYPBqHZn_Vr7IHgM_QckoQlM4yTNE9jH64dZvyxo"
+        }
+      ],
+      "rows": 1104,
+      "distinct": 1104
+    },
+    "coronet": {
+      "scope": "170 results for Coronet Instructional Films on 17 December 2026",
+      "profile": "prelinger",
+      "list_url": "https://ardrive.net/vjUfezgHFlH7ZKOCWzDlXTvg2Js86GtkKqzrk63c1E4",
+      "list_sha256": "aa63ad106632435df5c1864721b9d2b93ff213d7ba418a71c20155b1a73d85d3",
+      "receipts": [
+        {
+          "file": "receipts/coronet.txt",
+          "sha256": "dc0e52abf8c72276f2e292a8f572b1695924aa8d6698b7ddc862421911a9ccb3",
+          "source": "https://lost-landscapes-test.netlify.app/coronet/coronet-2026-12-22.receipt.txt"
+        }
+      ],
+      "rows": 5954,
+      "distinct": 5954
+    },
+    "commercials": {
+      "scope": "128 results for television commercials on 17 December 2026",
+      "profile": "prelinger",
+      "list_url": "https://ardrive.net/ISkSXVjyKdWmX46Gxj1pF30O0gjG5HLZnxbGqH_ebps",
+      "list_sha256": "92ee25359fbb00f633953e7ba0dbb18266e647cf0169bb5f4bfa1a86c341569b",
+      "receipts": [
+        {
+          "file": "receipts/commercials.txt",
+          "sha256": "a57816ccb81cb5326e6797ef56d6ea68f4d6a723b23e862d076acdd49256147d",
+          "source": "https://lost-landscapes-test.netlify.app/commercials/commercials-2026-12-25.receipt.txt"
+        }
+      ],
+      "rows": 4021,
+      "distinct": 4021
+    },
+    "gutenberg": {
+      "scope": "Plain text books in the 9 November 2026 snapshot",
+      "profile": "gutenberg",
+      "list_url": "https://ardrive.net/lRjS5W2E-yG89qFoDJn5N_-1K5dOPkqK83kVqlf8GSo",
+      "list_sha256": "9763d02cccb03067cc3f1ac8fe17655c2b0e45b476923cca20774e1e57f9d227",
+      "receipts": [
+        {
+          "file": "receipts/gutenberg.txt",
+          "sha256": "93aae86621d20b0ba3406656cf9f7249eb07850556b35708543a571e9e4e1c2f",
+          "source": "https://alexandria-progress.netlify.app/receipts/alexandria-project-gutenberg-2026-11-09.receipt.txt"
+        }
+      ],
+      "rows": 78240,
+      "distinct": 78240
+    },
+    "hashes-0-7": {
+      "scope": "Archive Team census, April 2016",
+      "profile": "catalogue",
+      "list_url": "https://ardrive.net/TKCN-Th5n54fbXyIUtEcLkCUrGwht6rUxxilTckgYqE",
+      "list_sha256": "7294881d2ade69aa8b717a8315ad1f87c1481a987ae5dec0d5786c0e6f818949",
+      "receipts": [
+        {
+          "file": "receipts/hashes-0-7.txt",
+          "sha256": "12a049a2a069f43bc795c0cddc2f0fe5b718a741e6fcee5f5a50136ecbc5b0c9",
+          "source": "https://alexandria-progress.netlify.app/receipts/hashes-0-7.receipt.txt"
+        }
+      ]
+    },
+    "hashes-8-f": {
+      "scope": "Archive Team census, April 2016",
+      "profile": "catalogue",
+      "list_url": "https://ardrive.net/DdVqy7PcxCmDCIepHJtlVA33__2jh9sJAYUqYiqrFYA",
+      "list_sha256": "bd144681277aa51f990640b4eba4a9db2c402516d5ccbe029dd9b6a122160ca3",
+      "receipts": [
+        {
+          "file": "receipts/hashes-8-f.txt",
+          "sha256": "b618b6399ad727167c996061241c800fa88e964d4687e87df744272114830168",
+          "source": "https://alexandria-progress.netlify.app/receipts/hashes-8-f.receipt.txt"
+        }
+      ]
+    },
+    "part-1": {
+      "scope": "Internet Archive video catalogue additions",
+      "profile": "catalogue",
+      "list_url": "https://ardrive.net/Y6ZHbnQg9zEhGcRKpuionIGs5ciwrXeQCvYDcjGWlUU",
+      "list_sha256": "29ac2e37ff6586e18fad2b88c04c128ce18f816e881e02cbb826fa00df113499",
+      "receipts": [
+        {
+          "file": "receipts/part-1.txt",
+          "sha256": "8f4e6299e0bf83c59149fe3fff51ecf67c37242880dc1359a45dc6348931f11e",
+          "source": "https://alexandria-progress.netlify.app/receipts/part-1.receipt.txt"
+        }
+      ]
+    },
+    "part-2": {
+      "scope": "Internet Archive video catalogue additions",
+      "profile": "catalogue",
+      "list_url": "https://ardrive.net/KhTyNNyqJMoYvqyGpv7pP3aZ8NSRXugq-XwAeH27blY",
+      "list_sha256": "62100938d341e0c0e9dec2dc9fb14601d929c21d94cb8fe3fc80575a87d18cb1",
+      "receipts": [
+        {
+          "file": "receipts/part-2.txt",
+          "sha256": "a9542cd5a8c8cfd10324489fd8a653b296f1e974254d6928fde2392f155e5ebe",
+          "source": "https://alexandria-progress.netlify.app/receipts/part-2.receipt.txt"
+        }
+      ]
+    },
+    "part-3": {
+      "scope": "Internet Archive video catalogue additions",
+      "profile": "catalogue",
+      "list_url": "https://ardrive.net/-N63KFtDMflHTbpIguhk49sRJolLtzm9ekcvQByXyho",
+      "list_sha256": "41dfe1e23b527d5037592fdbebfd4f242a1008371fc33ebfedabab0a1019d6ea",
+      "receipts": [
+        {
+          "file": "receipts/part-3.txt",
+          "sha256": "3c677bc3bd1d095268c82ee381af010415ff97587001056d0a9eafcf66adaddc",
+          "source": "https://alexandria-progress.netlify.app/receipts/part-3.receipt.txt"
+        }
+      ]
+    },
+    "part-4": {
+      "scope": "Internet Archive video catalogue additions",
+      "profile": "catalogue",
+      "list_url": "https://ardrive.net/NZGzjiaH3JCkNsQ6gHzyoJW6FT3ARXGoX0bCgprieDs",
+      "list_sha256": "7720f48f6c3706f8e16b104fcc08ec20b2c0d96147b0e29da174ebacc27a2fdd",
+      "receipts": [
+        {
+          "file": "receipts/part-4.txt",
+          "sha256": "8c78bd7695330f39f73e72c82d015f82a5353bf7dda3aac5d7426445b936cca7",
+          "source": "https://alexandria-progress.netlify.app/receipts/part-4.receipt.txt"
+        }
+      ]
+    },
+    "part-5": {
+      "scope": "Internet Archive video catalogue additions",
+      "profile": "catalogue",
+      "list_url": "https://ardrive.net/E4R1fSVqTJI1GuZ8eSWq3dkUMN2HIJZXYfDtoyBg72A",
+      "list_sha256": "7b2758ce8df2ffccf0370d37f5eecaa80b959316707fcc09844fa7c256a8f10b",
+      "receipts": [
+        {
+          "file": "receipts/part-5.txt",
+          "sha256": "fa0ee5af2b5cb1458ea43845bfecbf9f0dc595dac36c70f0eec3b8577d04c9fe",
+          "source": "https://alexandria-progress.netlify.app/receipts/part-5.receipt.txt"
+        }
+      ]
+    }
+  },
+  "bitcoin": {
+    "980110": {
+      "hash": "00000000000000000000f0fa75254333efdfe053d40b13e6ebfd148c1b942180",
+      "header": "006057351fb18ce230e971bf428d014730d02f8caccdc119facc000000000000000000001fe57e8ed3a87f4dac10a4d917c912586916a21868427afeffd9aec8bb0ea38edcb11f6b09170217c059b36b"
+    },
+    "980111": {
+      "hash": "000000000000000000012477e48ec4fa255635bed5db1217a76979e342adce21",
+      "header": "00e0a2338021941b8c14fdebe6130bd453e0dfef33432575faf000000000000000000000d7ceae5eb03c0e139a5a47ce6de1f96343cd97913a9f31865aef4c7c8f27bda374b21f6b0917021763aecad2"
+    },
+    "980118": {
+      "hash": "000000000000000000019316a55ea5fde4f9632c6317d7017f482e23c250294d",
+      "header": "00404b24e57d447c0fd81316da83c4ddda9fa5837bf7393e64ea0100000000000000000022aa16f992d65917044dd59c3f1fdd6caa54fde9efe8fc4c98af02c544873887fbc51f6b09170217d9a5e169"
+    },
+    "981022": {
+      "hash": "000000000000000000010ebf66037341a08da8e8e6b4d7a7f0e7cc8ef299d3f1",
+      "header": "00c056267336b0b513ac38391805a126f2a7f5532b8167d008d50100000000000000000006fc67c3d9f7901cccbf1de651c9b5921b09d7b2eca8762efd341174439d53b8e9b6286b09170217bf04e3e4"
+    },
+    "981025": {
+      "hash": "000000000000000000016e399c43556c966aa64eca28b29eb1634a5422d284a3",
+      "header": "00c0d431f1f72e95c3a5d67aec0a51e43475d91722451b74d1140200000000000000000054fcbd455159ad4e70c579dfe46df9ae6c3c0ce03cadefa6838d12ee8d0e228d6bb9286b091702176ce579eb"
+    },
+    "981662": {
+      "hash": "000000000000000000009208a3688df15f8074db6760fbec286b274f8268101f",
+      "header": "0000092081012625cfa79d7eb68437898827736fa68919eb2c9001000000000000000000858e6ede9ab475326f434b3ac34ef20b87cdec24ef9f4e38367d9b56bff2c6d902742f6b091702171a5cfcb7"
+    },
+    "981664": {
+      "hash": "0000000000000000000055e39ec11e85d65cef2562a7751bc39fcfe613f5532a",
+      "header": "0080293c5e2d4a62f7845236cefc4913d3b2287401af70a14925000000000000000000001a1c0d9991d8b04dd9bff755e9203959ea225b5a47d60bb5731a10dc8ac23a2c1d782f6b09170217738f365d"
+    },
+    "981676": {
+      "hash": "00000000000000000000234ccc1e68482831d62ca4cb70762c1a79d422263e0a",
+      "header": "00e0ff3f8de41b793afd707d64437817742c33c7fa94e1c454e301000000000000000000dc99a16c0be6c48de0796199091c27edaf4c06980253c3b771960fe8a6ae71751a952f6b09170217f7f866a9"
+    },
+    "981700": {
+      "hash": "000000000000000000000a3581e3699454a6e0a5a7287fc3372490383a5d0a5a",
+      "header": "000097201bc76499ebca04aa309375004a6a2ce2f478e44c9d800100000000000000000095e1ce03ea95e3ee148f09475ef20abe01590194e0451a66070e62c5d0029c6282e12f6b091702176595f97c"
+    }
+  }
+}
