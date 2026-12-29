@@ -9,3 +9,5 @@ The Met measurements cover the exact JSON responses listing identifiers. The SHA
 The checks establish no file-level overlap with the Internet Archive. They confer no permission to retrieve or publish underlying works. For each candidate, review its terms and match actual file versions before deciding on a read.
 
 The [additional checks](extra.csv) cover fifteen further observations, including web archive estimates, scientific releases and a third-party parliamentary derivative. The published scope takes precedence over the working name.
+
+We also [read the Met CSV twice](met.md) and compared its 504,020 IDs to two complete API responses. The table keeps the original ID response as its measurement scope.

@@ -1,6 +1,6 @@
 # Which collections are worth checking next?
 
-A useful first test is the German National Library’s export of 39,019,192 title records. One dated file holds the catalogue in about 4.97 GB. A second team can check the same bytes without moving the books. For a different test, the Met publishes a SHA-256 for a version of its catalogue CSV. A reader can compare that digest with a fresh read. The [first ten pilots](priorities.md) put these two questions first.
+A useful first test is the German National Library’s export of 39,019,192 title records. One dated file holds the catalogue in about 4.97 GB. A second team can check the same bytes without moving the books. For a different test, the Met publishes a SHA-256 for a version of its catalogue CSV. [Two fresh reads matched](culture/met.md). The API and CSV differed by one object ID. The [first ten pilots](priorities.md) put these two questions first.
 
 ## Read the survey
 
