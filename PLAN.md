@@ -1,14 +1,14 @@
 # Alexandria work plan
 
-Tito Jankowskiâ€™s [Card #593](editions/001.md) asks how a future reader can establish that a particular file already existed. The [2017 Internet Archive experiment](historical/2017/README.md) gives us a practical test. The original search interface disappeared. A copy of the calendar survived. Can a reader still find and check one photograph?
+Tito Jankowski’s [Card #593](editions/001.md) asks how a future reader can establish that a particular file already existed. The [2017 Internet Archive experiment](historical/2017/README.md) gives us a practical test. The original search interface disappeared. A copy of the calendar survived. Can a reader still find and check one photograph?
 
 We expect Alexandria to become an ongoing workstream of the 6529 Network Museum, with Tito leading the artistic and archival work. This plan proposes how the Museum and the wider network can support him. The first card funds the scope in its action plan. Later editions, infrastructure spending and institutional agreements each need a separate decision.
 
 ## Start with the artwork
 
-We propose linking each new Alexandria Meme Card to the completed work of the preceding Alexandria card. Alexandria II would carry the record for Titoâ€™s Card #593. Its own funding would have a separate scope. The archive publishes its results as soon as they are ready, even if the next card never appears.
+We propose linking each new Alexandria Meme Card to the completed work of the preceding Alexandria card. Alexandria II would carry the record for Tito’s Card #593. Its own funding would have a separate scope. The archive publishes its results as soon as they are ready, even if the next card never appears.
 
-The [publication strategy](docs/plan/publication.md) starts with a Bitcoin timestamp of the manifest, publishes the record on Ethereum and timestamps that finalized Ethereum publication on Bitcoin. The [working rehearsal](publication/README.md) takes the reader from three of Titoâ€™s lists to a reference for the next card. The original card remains unchanged.
+The [publication strategy](docs/plan/publication.md) starts with a Bitcoin timestamp of the manifest, publishes the record on Ethereum and timestamps that finalized Ethereum publication on Bitcoin. The [working rehearsal](publication/README.md) takes the reader from three of Tito’s lists to a reference for the next card. The original card remains unchanged.
 
 ## Work in order
 
@@ -30,7 +30,7 @@ Stages 1 through 4 can proceed together. Start the token recovery rehearsal on e
 
 The [census](census/README.md) describes the opportunity. The [collection register](collections/README.md) records what Tito and contributors have read, published or reported. The [specification](SPECIFICATION.md) describes rules a second implementation can exercise. Each [edition](editions/001.md) connects a work of art and its funding to the resulting evidence.
 
-Keep research candidates out of the published collection count. Preserve the annual census itself. Release the underlying records, methodology, change history and manifest together so that next yearâ€™s totals can be checked against this yearâ€™s data.
+Keep research candidates out of the published collection count. Preserve the annual census itself. Release the underlying records, methodology, change history and manifest together so that next year’s totals can be checked against this year’s data.
 
 ## Decisions for the first review
 
