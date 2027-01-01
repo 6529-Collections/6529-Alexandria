@@ -16,6 +16,8 @@ for name in sorted(tracked):
     text = page.read_text(encoding="utf-8")
     if not text.strip():
         errors.append(f"{name} is empty")
+    if "\u00e2\u20ac" in text:
+        errors.append(f"{name} contains garbled UTF-8 punctuation")
     for target in re.findall(r"\]\(([^)\s]+)\)", text):
         url = urlsplit(target)
         if url.scheme or url.netloc or not url.path:
