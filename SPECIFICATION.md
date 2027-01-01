@@ -6,7 +6,7 @@ Tito Jankowski’s [Alexandria](CREDITS.md) records a set of file fingerprints a
 
 **F1.** The fingerprint is SHA-256 of the complete file bytes, in order, without decoding, conversion or a filename. A reader compares all 32 bytes. A missing fingerprint establishes absence from this list alone.
 
-**F2.** In the three Prelinger lists each row contains the lowercase 64-digit hexadecimal SHA-256, one tab, the lowercase 40-digit hexadecimal SHA-1 identifier supplied by the archive and one LF byte. The identifier links the row to the archive’s catalogue. A reader uses SHA-256 for the match.
+**F2.** In the three Prelinger lists each row contains the lowercase 64-digit hexadecimal SHA-256, one tab, a lowercase 40-digit hexadecimal SHA-1 and one LF byte. The archive publishes the SHA-1 for all but 12 of the 11,079 rows, and it links the row to the archive’s catalogue. Those 12 rows, all in Lost Landscapes, are `_files.xml` indexes, and their SHA-1 comes from Tito’s read. A reader uses SHA-256 for the match.
 
 **F3.** The builder emits ASCII with no byte order mark. The first three lines below each end with LF. Replace `LABEL` with the collection name and `<TAB>` with byte 09. The label contains printable ASCII, with no leading or trailing space.
 
@@ -20,7 +20,13 @@ sha256<TAB>sha1
 
 **F5.** The list digest is SHA-256 of every byte including the comments and final LF. The list root commits to the set of fingerprints. Two lists with different labels can have the same root and different digests.
 
-**F6.** Future lists have a small and a full version. The small list follows F2. Where the archive publishes no SHA-1, it carries the archive’s MD5. Where there is neither, it carries the file’s path. The full list adds the item and file name, size, dates and other fields the archive publishes. Each version has its own digest and Bitcoin timestamp. The identifier helps a reader find a file and track completed work. It adds no security.
+**F6.** Each row pairs a SHA-256 with an identifier the file’s custodian can use to find the file. Where possible the identifier is public, so anyone can check which of the custodian’s files are on the list and which are missing.
+
+The best identifier is a cryptographic hash that the custodian publishes: SHA-1 first, then MD5 or another. Without one, a list uses the file path or whatever else the custodian uses to identify files. All rows in a list use the same kind, and the column header names it, such as `sha1`, `md5` or `path`. A reader uses the identifier to find a file and SHA-256 to match it.
+
+**F7.** A list with paths is UTF-8. A third comment line, `# Base:`, gives the address that comes before each path. Each file has its own row, so files with the same bytes repeat a SHA-256. Those rows are in ascending order of the UTF-8 bytes of their paths. The other rules in F3 and F4 apply.
+
+**F8.** A finding aid is a second file that describes the files on a list. It has one row for each place a file appears, with the SHA-256, the identifier, the item and file name, the size, the dates and any other field the custodian publishes. It has its own digest and Bitcoin timestamp. Not built: Tito has published no finding aid and has not set its file format.
 
 ## List root
 
