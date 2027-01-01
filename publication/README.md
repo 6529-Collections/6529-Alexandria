@@ -65,4 +65,6 @@ Read `alexandria.published.registry` and `alexandria.root`. Independently check 
 
 The contract enforces order, size limits and publisher authority. It cannot validate the facts inside JSON, the existence of a mint, a Bitcoin proof or a funding claim. A publisher can make a false or irreversible entry. Preserve corrections under fresh roots naming the affected root and reason in `correction`. Search `Published` events for later records of the same funding card. A correction cannot rewrite a card’s original citation.
 
+The publisher address cannot change after deployment. Use a Safe that needs approval from more than one signer, for example two of three. Its signers can change while its address stays the same.
+
 Before production, agree on publisher control and replacement, review the contract independently, verify the mint pipeline preserves the fragment, simulate failed and delayed writes and repeat the [recovery exercise](../docs/plan/publication.md) without project infrastructure. If a publisher is lost or the sequence breaks, preserve the old registry and require an explicit documented migration.
