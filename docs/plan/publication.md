@@ -4,7 +4,7 @@ A collector opens Alexandria II in 2126. Under this proposal the card tells them
 
 | Alexandria card | Record it carries | Work it can fund |
 | --- | --- | --- |
-| I, The Memes #593 | Titoâ€™s original proposal | The first agreed scope |
+| I, The Memes #593 | Tito’s original proposal | The first agreed scope |
 | II | The closing account for I, including the evidence and omissions | A separately agreed second scope |
 | III and each successor | The completed work of the immediately preceding Alexandria card | The next agreed scope |
 
@@ -15,7 +15,7 @@ Count Alexandria cards in the series, regardless of how many other Meme Cards ap
 1. **Bitcoin records the release.** Freeze the package and timestamp its manifest with OpenTimestamps. Verify the completed proof against a Bitcoin block. Anyone with the manifest and receipt can check this step without Ethereum.
 2. **Ethereum publishes the account.** Store the exact manifest, its SHA-256, the funding card and the Bitcoin transaction, block and proof digest. A reader with Ethereum access can recover what the publisher claimed even if the archive disappears.
 3. **Bitcoin records the Ethereum publication.** After finality, timestamp a statement identifying the release, Ethereum chain, registry, block, transaction, log and contents of the call. Return that second Bitcoin reference to Ethereum. Each date covers only the bytes committed by then.
-4. **The next card carries the reference.** Put the preceding release ID and both chain references in the next cardâ€™s metadata before mint. Consider incorporating the locator into the work with the artist. Confirm the minted metadata and preserve its reference independently on Ethereum. Follow the funding card and its own citation to go back another generation.
+4. **The next card carries the reference.** Put the preceding release ID and both chain references in the next card’s metadata before mint. Consider incorporating the locator into the work with the artist. Confirm the minted metadata and preserve its reference independently on Ethereum. Follow the funding card and its own citation to go back another generation.
 
 The [reference implementation and rehearsal](../../publication/README.md) show the proposed bytes, contract, costs and checks. A transaction from one network cannot establish finality on the other. A lost copy of the files still needs another custodian. No mint, contract deployment or change to the original artwork forms part of the rehearsal.
 
@@ -53,12 +53,12 @@ Each network gets its own status. A later Ethereum record of a 2017 Bitcoin proo
 
 ## The extinction test
 
-Give a reviewer only the chain, contract and token ID. Assume the artist, 6529, GitHub, the original archive, hosted search and the preferred storage gateway are unavailable. Use a clean machine and ordinary public chain access. Keep the verifier and addresses out of the reviewerâ€™s initial materials.
+Give a reviewer only the chain, contract and token ID. Assume the artist, 6529, GitHub, the original archive, hosted search and the preferred storage gateway are unavailable. Use a clean machine and ordinary public chain access. Keep the verifier and addresses out of the reviewer’s initial materials.
 
 1. Discover the series, publisher and release from the token. Explain why the publisher is relevant. Follow a correction and recover the earlier version.
 2. Recover the title, scope, dates and checking instructions. Record which fields remain readable when all remote files are withheld.
 3. Retrieve the package from an independent copy. Reconstruct the inventory, verify each digest and run a second implementation on a test vector.
 4. Check an actual file and its earliest evidence. Repeat with a changed byte, wrong receipt, unavailable mirror and an unrecognized publisher. The reader must identify each failure without making a false claim about the file.
-5. Publish the reviewerâ€™s starting information, external dependencies, cost, time and unresolved steps. Repeat after changing storage providers and at each annual release.
+5. Publish the reviewer’s starting information, external dependencies, cost, time and unresolved steps. Repeat after changing storage providers and at each annual release.
 
 Start with the [Detroit example](../../historical/2017/README.md). Today a reader who already has this repository can check a proof. The unassisted route from the token remains an open engineering and curatorial task.
