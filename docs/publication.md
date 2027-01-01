@@ -9,6 +9,12 @@ Tito Jankowski’s [first edition](../editions/001.md) starts with the earliest 
 5. **Publish the evidence.** Preserve the exact list on Arweave. Keep the signed item header and the completed timestamp proof. Publish the list and receipt locations, file sizes, digests, signing wallet and coverage note. Record who checked each claim and when. An independent reader retrieves the public copies and repeats the checks.
 6. **Record the cost.** Link spending to the relevant year and [edition](../editions/001.md). Record the amount left for the next year. Ask another custodian to retain a complete copy.
 
+## Keep a small list and a full list
+
+Preserve the small list on Arweave, where each byte has a one-time price. Keep the full list with several independent custodians. Its timestamp lets a reader check any copy. Include item and file names only when the archive already shows them to the public.
+
+If every full list is lost, the small list leads back to the archive’s catalogue without reading the files again. A test on 1 January 2027 matched the SHA-1 values in Tito’s three Prelinger lists to a catalogue copy saved on 17 December 2026. It returned file names for 11,067 of 11,079 rows. The other 12 are the Internet Archive’s own `_files.xml` indexes, which have no published SHA-1. Recovery depends on the archive still holding the file and its checksum. Identical files return every location.
+
 ## Corrections
 
 Keep the original record accessible. Publish the replacement under a new identifier with its own date and a link to the earlier digest. State which rows changed and why. Additions to an existing proof get their own receipt. Cite the earlier date only for bytes that the earlier proof covers.

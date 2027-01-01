@@ -20,6 +20,8 @@ sha256<TAB>sha1
 
 **F5.** The list digest is SHA-256 of every byte including the comments and final LF. The list root commits to the set of fingerprints. Two lists with different labels can have the same root and different digests.
 
+**F6.** Future lists have a small and a full version. The small list follows F2. Where the archive publishes no SHA-1, it carries the archive’s MD5. Where there is neither, it carries the file’s path. The full list adds the item and file name, size, dates and other fields the archive publishes. Each version has its own digest and Bitcoin timestamp. The identifier helps a reader find a file and track completed work. It adds no security.
+
 ## List root
 
 **R1.** Decode the first column into 32-byte values, remove duplicates and sort in ascending byte order. Reject an empty set. For each value compute SHA-256 of byte 00 followed by that value. For each adjacent pair compute SHA-256 of byte 01 followed by the left then right 32-byte results. Carry an unpaired last result unchanged. Repeat until one result remains. This is the tree shape used in [RFC 6962, section 2.1](https://www.rfc-editor.org/rfc/rfc6962#section-2.1).
