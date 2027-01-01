@@ -26,4 +26,6 @@ Tito preserved the Archive Team’s April 2016 census in two parts and later vid
 | US National Archives, 1950 Census | 207 TB read | Checked list |
 | US National Archives, 1940 Census | 17 TB read | Checked list |
 
+[How Alexandria records Internet Archive files](internet-archive.md) explains which files and dates the lists and finding aids use.
+
 Tito’s [roadmap](https://alexandria-check.netlify.app/roadmap/) includes libraries, museums, the internet and scientific collections. His [invitation to artists](https://6529.io/waves/b38288e6-ca9d-45ce-8323-3dc5e094f04e?serialNo=1783744) also names human and natural history. Each future entry needs its own source, permissions, scope and funding record.
