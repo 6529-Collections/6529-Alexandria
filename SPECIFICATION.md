@@ -24,9 +24,28 @@ sha256<TAB>sha1
 
 The best identifier is a cryptographic hash that the custodian publishes: SHA-1 first, then MD5 or another. Without one, a list uses the file path or whatever else the custodian uses to identify files. All rows in a list use the same kind, and the column header names it, such as `sha1`, `md5` or `path`. A reader uses the identifier to find a file and SHA-256 to match it.
 
-**F7.** A list with paths is UTF-8. A third comment line, `# Base:`, gives the address that comes before each path. Each file has its own row, so files with the same bytes repeat a SHA-256. Those rows are in ascending order of the UTF-8 bytes of their paths. The other rules in F3 and F4 apply.
+**F7.** A list with paths never repeats a row. Identical files at two paths get two rows, because each row gives a different location. This example lists the same three bytes, `abc`, at two paths:
 
-**F8.** A finding aid is a second file that describes the files on a list. It has one row for each place a file appears, with the SHA-256, the identifier, the item and file name, the size, the dates and any other field the custodian publishes. It has its own digest and Bitcoin timestamp. Not built: Tito has published no finding aid and has not set its file format.
+```text
+# Archive: Example Archive
+# Collection: Example
+# Base: https://example.org/files/
+sha256<TAB>path
+ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad<TAB>backup/b.txt
+ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad<TAB>photos/a.txt
+```
+
+These rules replace F3 and F4 for a list with paths:
+
+- The file is UTF-8 with no byte order mark, and every line ends with LF.
+- The `# Base:` line comes third and ends with `/`. The base followed by the original path gives the file’s address.
+- Rows are in ascending order of SHA-256, then of the UTF-8 bytes of the path as written in the row.
+- The same SHA-256 and path together appear once. One path with two SHA-256 values stops the build.
+- A path keeps the custodian’s exact characters, with no Unicode normalization, apart from four. Write a tab as `\t`, a line feed as `\n`, a carriage return as `\r` and a backslash as `\\`. A reader reverses this before using the path.
+
+The tools in this repository read lists with SHA-1 and the Gutenberg list in R2. They do not read lists with paths or MD5 yet.
+
+**F8.** A finding aid is a second file that describes the files on a list. It has one row for each place a file appears, with the SHA-256, the identifier, the item and file name, the size, the dates and any other field the custodian publishes. It names the digest of its list, and it has its own digest and Bitcoin timestamp. Not built: Tito has published no finding aid and has not set its file format.
 
 ## List root
 
