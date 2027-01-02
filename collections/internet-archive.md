@@ -1,6 +1,6 @@
 # How Alexandria records Internet Archive files
 
-Each row of a list holds a file’s SHA-256 and the SHA-1 that the Internet Archive publishes for it. The list has no dates. The names, sizes and dates belong in the [finding aid](../docs/publication.md#pair-each-list-with-a-finding-aid), which is not published yet.
+Each row of a list holds a file’s SHA-256 and its SHA-1. The Internet Archive publishes the SHA-1 for most files, and [rule F2](../SPECIFICATION.md#file-and-list) names the 12 rows where it comes from Tito’s read. The list has no dates. The names, sizes and dates belong in the [finding aid](../docs/publication.md#pair-each-list-with-a-finding-aid), which is not published yet.
 
 ## Which files
 
@@ -17,8 +17,17 @@ The Archive keeps two dates for an item. Its [metadata documentation](https://ar
 
 The finding aid will give both. The census uses `publicdate` to decide which files to read first, because it has one meaning for every year. The Archive’s software sets it, and uploaders cannot edit it. The Archive has not confirmed this choice. A different choice would change the reading order, and no file would need a second read.
 
-## Where a date looks wrong
+## Where a date needs a closer look
 
-Either date can be wrong. We compared the dates of 2,545 early video items with the times of their files. For 28 items the files are years newer than `publicdate`. Fourteen of them are television recordings that carry the broadcast date.
+On 31 December 2026 we checked the 2,545 video items with a `publicdate` through 2003, as listed by the Archive’s [advanced search](https://archive.org/advancedsearch.php) on 30 December. We compared `publicdate` with `addeddate` and with the modification times of the uploaded videos in the Archive’s metadata. Of these items, 20 had no such file time.
 
-The census keeps such items. The finding aid will give the Archive’s dates unchanged and mark the ones that look wrong. The dates do not affect the proof that a file existed, which comes from the SHA-256 and the list’s own timestamp.
+| Result | Items |
+| --- | ---: |
+| The video is at least two years newer than `publicdate` | 79 |
+| Of those, `addeddate` is also years later | 14 |
+| Of those, the item is a television recording and both dates give the broadcast time | 14 |
+| Of those, the two dates agree and only the file is newer | 51 |
+
+A file’s time can change when someone replaces the file, so a newer file alone does not show that a date is wrong. The first two groups of 14 have a second sign.
+
+The census keeps all 79 items. The finding aid will give the Archive’s dates unchanged and mark the 28 items with a second sign. The dates do not affect the proof that a file existed, which comes from the SHA-256 and the list’s own timestamp.
