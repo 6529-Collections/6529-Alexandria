@@ -12,10 +12,10 @@ The Archive keeps two dates for an item. Its [metadata documentation](https://ar
 
 | Field | Name on archive.org | Meaning |
 | --- | --- | --- |
-| `publicdate` | Date archived | The time the item was created on archive.org |
+| `publicdate` | Date archived | The time the item was created on archive.org. The Archive sets it when the item’s first catalog task finishes, which can be later if the media came later |
 | `addeddate` | Date added | Before December 2019, the time the item was created. Since then, the time it joined public search |
 
-The finding aid will give both. The census uses `publicdate` to decide which files to read first, because it has one meaning for every year. The Archive’s software sets it, and uploaders cannot edit it. The Archive has not confirmed this choice. A different choice would change the reading order, and no file would need a second read.
+The finding aid will give both. The census uses `publicdate` to decide which files to read first, because its definition did not change in December 2019. The Archive’s software sets it, and uploaders cannot edit it. The Archive has not confirmed this choice. A different choice would change the reading order, and no file would need a second read.
 
 ## Where a date needs a closer look
 
