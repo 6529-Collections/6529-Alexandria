@@ -6,7 +6,7 @@ Tito Jankowski’s [Alexandria](CREDITS.md) records a set of file fingerprints a
 
 **F1.** The fingerprint is SHA-256 of the complete file bytes, in order, without decoding, conversion or a filename. A reader compares all 32 bytes. A missing fingerprint establishes absence from this list alone.
 
-**F2.** In the three Prelinger lists each row contains the lowercase 64-digit hexadecimal SHA-256, one tab, the lowercase 40-digit hexadecimal SHA-1 identifier supplied by the archive and one LF byte. The identifier links the row to the archive’s catalogue. A reader uses SHA-256 for the match.
+**F2.** In the three Prelinger lists each row contains the lowercase 64-digit hexadecimal SHA-256, one tab, a lowercase 40-digit hexadecimal SHA-1 and one LF byte. The archive publishes the SHA-1 for all but 12 of the 11,079 rows, and it links the row to the archive’s catalogue. Those 12 rows, all in Lost Landscapes, are `_files.xml` indexes, and their SHA-1 comes from Tito’s read. A reader uses SHA-256 for the match.
 
 **F3.** The builder emits ASCII with no byte order mark. The first three lines below each end with LF. Replace `LABEL` with the collection name and `<TAB>` with byte 09. The label contains printable ASCII, with no leading or trailing space.
 
@@ -19,6 +19,33 @@ sha256<TAB>sha1
 **F4.** The builder takes one row per distinct SHA-256 and orders rows by ascending SHA-256 bytes. Repeated reads with the same size and identifiers collapse into one row. Conflicting sizes or identifiers stop the build. The annual inventory retains the separate source file count. The list alone cannot recover it.
 
 **F5.** The list digest is SHA-256 of every byte including the comments and final LF. The list root commits to the set of fingerprints. Two lists with different labels can have the same root and different digests.
+
+**F6.** Each row pairs a SHA-256 with an identifier the file’s custodian can use to find the file. Where possible the identifier is public, so anyone can check which of the custodian’s files are on the list and which are missing.
+
+The best identifier is a cryptographic hash that the custodian publishes: SHA-1 first, then MD5 or another. Without one, a list uses the file path or whatever else the custodian uses to identify files. All rows in a list use the same kind, and the column header names it, such as `sha1`, `md5` or `path`. A reader uses the identifier to find a file and SHA-256 to match it.
+
+**F7.** A list with paths never repeats a row. Identical files at two paths get two rows, because each row gives a different location. This example lists the same three bytes, `abc`, at two paths:
+
+```text
+# Archive: Example Archive
+# Collection: Example
+# Base: https://example.org/files/
+sha256<TAB>path
+ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad<TAB>backup/b.txt
+ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad<TAB>photos/a.txt
+```
+
+These rules replace F3 and F4 for a list with paths:
+
+- The file is UTF-8 with no byte order mark, and every line ends with LF.
+- The `# Base:` line comes third and ends with `/`. The base followed by the original path gives the file’s address.
+- Rows are in ascending order of SHA-256, then of the UTF-8 bytes of the path as written in the row.
+- The same SHA-256 and path together appear once. One path with two SHA-256 values stops the build.
+- A path keeps the custodian’s exact characters, with no Unicode normalization, apart from four. Write a tab as `\t`, a line feed as `\n`, a carriage return as `\r` and a backslash as `\\`. A reader reverses this before using the path.
+
+The tools in this repository read lists with SHA-1 and the Gutenberg list in R2. They do not read lists with paths or MD5 yet.
+
+**F8.** A finding aid is a second file that describes the files on a list. It has one row for each place a file appears, with the SHA-256, the identifier, the item and file name, the size, the dates and any other field the custodian publishes. It names the digest of its list, and it has its own digest and Bitcoin timestamp. Not built: Tito has published no finding aid and has not set its file format.
 
 ## List root
 

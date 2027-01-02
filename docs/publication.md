@@ -9,6 +9,14 @@ Tito Jankowski’s [first edition](../editions/001.md) starts with the earliest 
 5. **Publish the evidence.** Preserve the exact list on Arweave. Keep the signed item header and the completed timestamp proof. Publish the list and receipt locations, file sizes, digests, signing wallet and coverage note. Record who checked each claim and when. An independent reader retrieves the public copies and repeats the checks.
 6. **Record the cost.** Link spending to the relevant year and [edition](../editions/001.md). Record the amount left for the next year. Ask another custodian to retain a complete copy.
 
+## Pair each list with a finding aid
+
+Each row of a list holds a file’s SHA-256 and the custodian’s identifier for it. A [finding aid](https://dictionary.archivists.org/entry/finding-aid.html) is a second file that gives the name and location of every file on the list, with the other fields in [rule F8](../SPECIFICATION.md#file-and-list). Tito has not published a finding aid or set its file format.
+
+Preserve the list in independent storage, such as Arweave. Ask several independent custodians to keep copies of the finding aid. A reader checks a copy by comparing its digest with the one in the timestamp. Publish a name or path only if the custodian already shows it to the public.
+
+If every copy of the finding aid is lost, a reader can look up the list’s identifiers in the custodian’s catalogue, as long as the catalogue is available and still lists them. A test on 1 January 2027 used the SHA-1 values in Tito’s three Prelinger lists and an unpublished copy of the Internet Archive’s catalogue, saved on 17 December 2026. The lookup returned file names for 11,067 of 11,079 rows. The other 12 are `_files.xml` indexes, for which the archive publishes no SHA-1. Lookup by MD5 or path is untested.
+
 ## Corrections
 
 Keep the original record accessible. Publish the replacement under a new identifier with its own date and a link to the earlier digest. State which rows changed and why. Additions to an existing proof get their own receipt. Cite the earlier date only for bytes that the earlier proof covers.
